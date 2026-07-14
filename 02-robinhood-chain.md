@@ -40,10 +40,10 @@ You don't need any of this to launch — the bot handles it — but here it is f
 | **Chain ID** | 4663 |
 | **Gas token** | ETH |
 | **Built on** | Arbitrum stack (Layer-2) |
-| **DEX** | Uniswap V3 (canonical deployment) |
+| **DEX** | Uniswap V2 (canonical deployment) |
 | **Explorer** | [robinhoodchain.blockscout.com](https://robinhoodchain.blockscout.com) |
 
-Every HoodTech token pairs against **WETH** in a Uniswap V3 pool. That's the same battle-tested DEX millions of people already use — we didn't invent our own exchange, we just make launching on the real one dead simple.
+Every HoodTech token pairs against **WETH** in a Uniswap V2 pool. That's the same battle-tested DEX millions of people already use — we didn't invent our own exchange, we just make launching on the real one dead simple.
 
 ---
 

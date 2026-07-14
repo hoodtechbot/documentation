@@ -5,7 +5,7 @@ HoodTech is a token launcher that lives inside Telegram. You message a bot, answ
 There's no app to install, no seed phrase to scribble down before you can do anything, and no browser wallet to fight with. If you can send a Telegram message, you can launch a token.
 
 ![The HoodTech start panel](screenshots/01-intro-start-panel.png)
-<!-- SCREENSHOT: filename screenshots/01-intro-start-panel.png — Open @HoodTechBot and send /start. Capture the full welcome panel: the "Welcome to HoodTech" header, the four bullet points (1B supply / liquidity locked forever / you earn 0.5% / launch fee 0.0005 ETH), and the main menu buttons underneath. This is the money shot for the whole doc. -->
+<!-- SCREENSHOT: filename screenshots/01-intro-start-panel.png — Open @HoodTechBot and send /start. Capture the full welcome panel: the "Welcome to HoodTech" header, the four bullet points (10M supply / liquidity locked / you earn half the 2% fee / launch fee 0.0005 ETH), and the main menu buttons underneath. This is the money shot for the whole doc. -->
 
 ---
 
@@ -13,11 +13,11 @@ There's no app to install, no seed phrase to scribble down before you can do any
 
 Every token that comes out of HoodTech is built the same way, on purpose. No surprises, no hidden switches:
 
-- **1,000,000,000 fixed supply.** That's it. No minting more later, no secret dev allocation sitting in a wallet.
-- **Zero tax.** Buys and sells aren't taxed by the token itself.
-- **Zero owner powers.** Once it's live, nobody can pause it, blacklist you, or change the rules. There's no "owner" holding the keys.
-- **Liquidity locked forever.** The entire supply goes straight into a locked liquidity pool that has no withdrawal path. Nobody can pull the rug — not even us. (More on exactly how in [Supply, fees & the lock](04-tokenomics-and-fees.md).)
-- **You earn on every trade.** Every swap pays a 1% fee. Half of that — 0.5% of all trading volume — is yours, forever, claimable in ETH.
+- **10,000,000 fixed supply.** Minted once at deploy. No minting more later, no secret dev allocation sitting in a wallet.
+- **A sniper shield, then a flat 2% fee.** Trades in the first ~30 minutes pay a launch tax that starts at 20% and melts down to 2% — that's what makes block-zero sniper bots pointless. After that it's a flat 2% on buys and sells, locked.
+- **No rug levers.** No blacklist, no max wallet, no transfer delay, and the fee code physically can't block a sell — no honeypot, ever. The tax is hard-capped at 10% in the contract itself.
+- **Liquidity locked.** The supply goes into a Uniswap V2 pool that's seeded and locked at launch, and the token's code has no path to pull liquidity out. Nobody can rug it — not even us. (More on exactly how in [Supply, fees & the lock](04-tokenomics-and-fees.md).)
+- **You earn on every trade.** The 2% fee splits 50/50 — half of it, **1% of all trading volume**, is yours, forever, paid in ETH.
 
 The launch itself costs **0.0005 ETH** plus gas. Robinhood Chain gas is cheap, so a full launch is a few cents.
 
@@ -29,7 +29,7 @@ The launch itself costs **0.0005 ETH** plus gas. Robinhood Chain gas is cheap, s
 
 **People who want a fair start.** No presale, no team tokens, no wallet that quietly holds 20% of supply waiting to dump. Everyone including the creator buys from the same pool at the same price.
 
-**Anyone who's been rugged before.** The liquidity is locked with no exit. That's not a promise in a Telegram post — it's how the contract is built. See [the lock](04-tokenomics-and-fees.md#the-lock-why-it-cant-be-rugged).
+**Anyone who's been rugged before.** The liquidity is locked, the contract can't honeypot, and snipers get taxed out of the first blocks. That's not a promise in a Telegram post — it's how the contract is built. See [the lock](04-tokenomics-and-fees.md#the-lock-why-it-cant-be-rugged).
 
 ---
 

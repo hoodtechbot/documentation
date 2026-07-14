@@ -15,7 +15,7 @@ These are the full docs for the HoodTech bot ([@HoodTechBot](https://t.me/HoodTe
 | [01 — What is HoodTech](01-introduction.md) | The one-minute version. What you get and why it exists. |
 | [02 — Robinhood Chain](02-robinhood-chain.md) | The Layer-2 we launch on and why it's a good home for new tokens. |
 | [03 — Why launch here](03-why-hoodtech.md) | The problems with today's launchpads and how we fix them. |
-| [04 — Supply, fees & the lock](04-tokenomics-and-fees.md) | The 1B supply, the locked liquidity, and the exact fee split — in plain English. |
+| [04 — Supply, fees & the lock](04-tokenomics-and-fees.md) | The 10M supply, the locked liquidity, the sniper tax, and the exact fee split — in plain English. |
 
 ## Using the bot
 

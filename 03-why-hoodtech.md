@@ -55,7 +55,7 @@ No spreadsheets of private keys. No stopwatch. It's a few taps.
 
 The classic rug: a token launches, people buy in, and then the creator pulls all the liquidity out and vanishes. Everyone's holdings go to zero. It happens constantly, and it poisons trust for every honest launch too.
 
-**What we do:** the entire supply goes into one locked liquidity position that has **no withdrawal path in the contract**. There is literally no function to pull it. Not for the creator, not for HoodTech. It can't be rugged because the code doesn't allow it — and anyone can verify that on the explorer. Full detail in [Supply, fees & the lock](04-tokenomics-and-fees.md).
+**What we do:** the supply goes into a Uniswap V2 pool that's seeded and locked at launch, and the token contract has **no path to pull liquidity out** — the only thing its code can ever do to the pool is add to it. Not the creator, not HoodTech. It can't be rugged because the code doesn't allow it — and anyone can verify that on the explorer. Full detail in [Supply, fees & the lock](04-tokenomics-and-fees.md).
 
 ---
 
@@ -67,8 +67,9 @@ The classic rug: a token launches, people buy in, and then the creator pulls all
 | You go to it | It's already where you are |
 | No wallet/supply tools — you're on your own | Built-in bundles: up to 3 presets × 20 wallets |
 | "Trust us" on the liquidity | Liquidity locked in code, no exit path |
-| Hidden or confusing fees | Flat 1% trade fee, split 50/50, published |
-| Team allocations & presales | 1B fixed supply, everyone buys the same pool |
+| Snipers feast on the open | Launch tax starts at 20% and melts to 2% — block-zero sniping doesn't pay |
+| Hidden or confusing fees | Flat 2% trade fee after launch, split 50/50, published |
+| Team allocations & presales | 10M fixed supply, everyone buys the same pool |
 
 That's the whole pitch: **the easiest way to launch fairly, with the tools the pros use, and liquidity nobody can pull.**
 

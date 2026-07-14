@@ -75,19 +75,19 @@ Send **`/balances`** (or 💼 Wallet → 📊 All wallets) for one clean screen:
 
 ## Claiming your creator fees
 
-This is the part that pays you. Every trade on your token pays that 1% fee, and **half of it is yours** — accruing quietly whether you're watching or not.
+This is the part that pays you. Every trade on your token pays that 2% fee, and **half of it is yours** — 1% of all volume, converted to ETH and accruing quietly whether you're watching or not.
 
 Send **`/mytokens`** (or tap 🪙 My tokens). For each token you launched, you see its current **market cap** and how much you have **claimable right now** — in ETH and tokens.
 
 ![My tokens with claimable fees](screenshots/07-09-mytokens.png)
 <!-- SCREENSHOT: filename screenshots/07-09-mytokens.png — Send /mytokens and capture a token card showing "Market cap: X ETH" and "Claimable now: Y ETH + Z tokens", with the 💸 Collect + claim fees and 🔎 Scanner buttons. -->
 
-Tap **💸 Collect + claim fees** and the bot pulls the accrued fees out of the pool and sends your share to your main wallet.
+Tap **💸 Collect + claim fees** and the bot collects your accrued fee share and sends it to your main wallet.
 
 ![Fees claimed](screenshots/07-10-claim-done.png)
 <!-- SCREENSHOT: filename screenshots/07-10-claim-done.png — After claiming on a token with some volume, capture the "✅ Claimed X ETH + Y tokens" confirmation. -->
 
-Claim as often or as rarely as you like. The fees keep adding up in the pool until you collect them — there's no deadline and no way to lose them.
+Claim as often or as rarely as you like. The fees keep adding up until you collect them — there's no deadline and no way to lose them.
 
 ---
 

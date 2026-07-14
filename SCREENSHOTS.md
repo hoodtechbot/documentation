@@ -31,7 +31,7 @@ Every image the docs expect, in the order it makes sense to capture them. Take e
 ## 04 — Supply, fees & the lock
 | File | What to capture |
 |---|---|
-| `04-fees-supply-explorer.png` | Token page on Blockscout showing Total Supply = 1,000,000,000. |
+| `04-fees-supply-explorer.png` | Token page on Blockscout showing Total Supply = 10,000,000. |
 | `04-fees-claim.png` | 🪙 My tokens card with "Claimable now: X ETH + Y tokens" + Collect + claim button. |
 
 ## 05 — The bot, step by step

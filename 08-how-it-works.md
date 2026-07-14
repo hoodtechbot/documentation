@@ -30,12 +30,12 @@ A few things that follow from that:
 
 When you tap **LAUNCH**, a lot happens in a single, tidy sequence:
 
-1. Deploy your token contract (the fixed 1B supply).
-2. Create the Uniswap V3 pool and set the 1 ETH starting price.
-3. Drop the entire supply into one liquidity position — minted straight into the locker with no way back out.
-4. If you asked for a dev buy, make your buy in that same transaction.
+1. Deploy your token contract (the fixed 10M supply) — with the WETH pair address already computed and flagged inside it, so taxes and MEV protection are armed before the pool even exists.
+2. Create the Uniswap V2 pair, seed the liquidity at the 1 ETH starting valuation, and lock the LP.
+3. Open trading — the sniper tax (20% melting to 2% over ~30 minutes) and same-block anti-MEV go live with the very first trade.
+4. If you asked for a dev buy, make your buy in that same motion.
 
-Because it's one motion, there's no awkward gap where the pool exists but the liquidity isn't locked yet, and no window for someone to jump in ahead of your own first buy.
+Because it's one motion, there's no awkward gap where the pool exists but the liquidity isn't locked yet, no window where anyone trades at 0% tax, and no room for someone to jump in ahead of your own first buy.
 
 ---
 

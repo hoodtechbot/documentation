@@ -99,10 +99,10 @@ If you pick **💸 Dev buy**, the bot asks how much ETH to buy with. Send an amo
 
 ### 3d. Check the confirmation card and launch
 
-Whatever you picked, the bot shows a **confirmation card** with everything laid out: name, symbol, the 1 ETH starting market cap, the 1B supply, the 1% trade fee (0.5% to you), the launch fee, your buy details, and the total ETH you need versus what you have.
+Whatever you picked, the bot shows a **confirmation card** with everything laid out: name, symbol, the 1 ETH starting market cap, the 10M supply, the 2% trade fee (half of it to you), the launch fee, your buy details, and the total ETH you need versus what you have.
 
 ![Launch confirmation card](screenshots/05-09-launch-confirm.png)
-<!-- SCREENSHOT: filename screenshots/05-09-launch-confirm.png — Capture the "🚀 Confirm launch" card showing the name/symbol, "Starting mcap: 1 ETH · Supply: 1B", "Trade fee: 1% (0.5% to you forever)", the launch fee, buy mode line, and the "Total needed / you have" line, with the ✅ LAUNCH and ❌ Cancel buttons. -->
+<!-- SCREENSHOT: filename screenshots/05-09-launch-confirm.png — Capture the "🚀 Confirm launch" card showing the name/symbol, "Starting mcap: 1 ETH · Supply: 10M", "Trade fee: 2% (half to you forever)", the launch fee, buy mode line, and the "Total needed / you have" line, with the ✅ LAUNCH and ❌ Cancel buttons. -->
 
 If your wallet is short on ETH, the card tells you plainly — "Main wallet can't cover the launch fee + gas" — and gives you a **💼 Fund main wallet** button instead of the launch button. Top it up, then come back.
 

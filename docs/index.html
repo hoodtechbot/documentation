@@ -5,19 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HoodTech Docs</title>
 <meta name="description" content="HoodTech Docs. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta name="theme-color" content="#04080a">
+<meta property="og:title" content="HoodTech Docs">
+<meta property="og:description" content="HoodTech Docs. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta property="og:site_name" content="HoodTech Docs">
+<meta property="og:image" content="https://hood.tech/underthehood/assets/crew-banner.webp">
 <link rel="icon" type="image/png" href="assets/logo-favicon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
+<div class="grid-bg" aria-hidden="true"></div>
 <div class="nav">
-  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
   <a class="brand" href="index.html">
     <img src="assets/logo-emblem.webp" alt="">
-    <span><b>HoodTech</b> <small>Docs</small></span>
+    <b>Hood<em>.</em>Tech</b> <small>Docs</small>
   </a>
   <div class="spacer"></div>
-  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
-  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="top desk" href="https://hood.tech/#top">← hood.tech</a>
+  <a class="pill pill-ghost desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
   <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
 </div>
 <div class="wrap">
@@ -36,11 +45,18 @@
 <a href="08-how-it-works.html">How the engine works</a>
 </nav>
   <main class="main">
+    <header class="home-hero">
+      <div class="kicker">Say Less · Launch More · Feed The Hood</div>
+      <h1>HoodTech <span class="lime">Docs</span></h1>
+      <p class="lead">Launch a real token on Robinhood Chain from Telegram in about a minute. Everything the bot and the contracts do, explained in plain English.</p>
+      <div class="hero-cta">
+        <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+        <a class="pill pill-ghost" href="05-bot-guide.html">Read the guide</a>
+      </div>
+      <div class="crew"><img src="assets/crew-banner.webp" width="3168" height="1344" loading="lazy" decoding="async" alt="The full Hood Tech crew on a neon night street"></div>
+    </header>
     <article class="content">
-      <h1 id="hoodtech-docs">HoodTech Docs</h1>
-<p><strong>Say Less · Launch More · Feed The Hood</strong></p>
-<p>Launch a real token on Robinhood Chain from Telegram in about a minute. No dashboards, no wallet extensions, no "connect wallet" popups. You type a name, you type a symbol, you tap Launch. Done.</p>
-<p>These are the full docs for the HoodTech bot (<a href="https://t.me/HoodTechBot">@HoodTechBot</a>) and the contracts behind it.</p>
+      <p>These are the full docs for the HoodTech bot (<a href="https://t.me/HoodTechBot">@HoodTechBot</a>) and the contracts behind it.</p>
 <hr />
 <h2 id="start-here">Start here</h2>
 <table>
@@ -65,7 +81,7 @@
 </tr>
 <tr>
 <td><a href="04-tokenomics-and-fees.html">04 — Supply, fees &amp; the lock</a></td>
-<td>The 1B supply, the locked liquidity, and the exact fee split — in plain English.</td>
+<td>The 10M supply, the locked liquidity, the sniper tax, and the exact fee split — in plain English.</td>
 </tr>
 </tbody>
 </table>
@@ -108,16 +124,47 @@
 </tbody>
 </table>
 <hr />
-      <div class="pn">
+    </article>
+    <div class="pn">
 <a class="next" href="01-introduction.html"><div class="dir">Next →</div><div class="lbl">What is HoodTech</div></a>
 </div>
-    </article>
-    <footer>
-      HoodTech · Say Less · Launch More · Feed The Hood ·
-      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
-      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
-    </footer>
   </main>
 </div>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>Hood.Tech</h4>
+      <p>The docs for the Telegram launchpad on Robinhood Chain. Deploy, lock and earn without leaving the chat.</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="01-introduction.html">What is HoodTech</a></li>
+        <li><a href="02-robinhood-chain.html">Robinhood Chain</a></li>
+        <li><a href="03-why-hoodtech.html">Why launch here</a></li>
+        <li><a href="04-tokenomics-and-fees.html">Supply, fees & lock</a></li>
+        <li><a href="05-bot-guide.html">The bot, step by step</a></li>
+        <li><a href="06-bundles-guide.html">Bundles</a></li>
+        <li><a href="07-selling-and-managing.html">Selling & managing</a></li>
+        <li><a href="08-how-it-works.html">How the engine works</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Telegram Bot ↗</a></li>
+        <li><a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram Community ↗</a></li>
+        <li><a href="https://hood.tech/">Hood.Tech</a></li>
+        <li><a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">X / Twitter ↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 Hood Tech · All liquidity locked, all love kept</span>
+    <span>Not financial advice. Tokens launched via Hood Tech are community assets.</span>
+  </div>
+  <div class="foot-word" aria-hidden="true">Hood.Tech</div>
+</footer>
 </body>
 </html>

@@ -5,19 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Why launch here · HoodTech Docs</title>
 <meta name="description" content="Why launch here. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta name="theme-color" content="#04080a">
+<meta property="og:title" content="Why launch here · HoodTech Docs">
+<meta property="og:description" content="Why launch here. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta property="og:site_name" content="HoodTech Docs">
+<meta property="og:image" content="https://hood.tech/underthehood/assets/crew-banner.webp">
 <link rel="icon" type="image/png" href="assets/logo-favicon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
+<div class="grid-bg" aria-hidden="true"></div>
 <div class="nav">
-  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
   <a class="brand" href="index.html">
     <img src="assets/logo-emblem.webp" alt="">
-    <span><b>HoodTech</b> <small>Docs</small></span>
+    <b>Hood<em>.</em>Tech</b> <small>Docs</small>
   </a>
   <div class="spacer"></div>
-  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
-  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="top desk" href="https://hood.tech/#top">← hood.tech</a>
+  <a class="pill pill-ghost desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
   <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
 </div>
 <div class="wrap">
@@ -36,9 +45,13 @@
 <a href="08-how-it-works.html">How the engine works</a>
 </nav>
   <main class="main">
+    <header class="page-head">
+      <div class="kicker">Start here · 03/08</div>
+      <h1>Why launch here</h1>
+      <img class="page-char" src="assets/characters/unc.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </header>
     <article class="content">
-      <h1 id="03-why-launch-here">03 — Why launch here</h1>
-<p>Launching a token <em>should</em> be simple. In practice, most launchpads make you choose between three bad options: something too technical to use, something that rugs you, or something that gives whoever launches fastest an unfair edge you can't match.</p>
+      <p>Launching a token <em>should</em> be simple. In practice, most launchpads make you choose between three bad options: something too technical to use, something that rugs you, or something that gives whoever launches fastest an unfair edge you can't match.</p>
 <p>HoodTech is built to fix all three. Here's the honest breakdown of what's wrong with the usual way, and what we do instead.</p>
 <hr />
 <h2 id="problem-1-launching-is-still-too-hard-for-normal-people">Problem 1 — Launching is still too hard for normal people</h2>
@@ -66,7 +79,7 @@
 <hr />
 <h2 id="problem-4-you-cant-trust-the-liquidity">Problem 4 — You can't trust the liquidity</h2>
 <p>The classic rug: a token launches, people buy in, and then the creator pulls all the liquidity out and vanishes. Everyone's holdings go to zero. It happens constantly, and it poisons trust for every honest launch too.</p>
-<p><strong>What we do:</strong> the entire supply goes into one locked liquidity position that has <strong>no withdrawal path in the contract</strong>. There is literally no function to pull it. Not for the creator, not for HoodTech. It can't be rugged because the code doesn't allow it — and anyone can verify that on the explorer. Full detail in <a href="04-tokenomics-and-fees.html">Supply, fees &amp; the lock</a>.</p>
+<p><strong>What we do:</strong> the supply goes into a Uniswap V2 pool that's seeded and locked at launch, and the token contract has <strong>no path to pull liquidity out</strong> — the only thing its code can ever do to the pool is add to it. Not the creator, not HoodTech. It can't be rugged because the code doesn't allow it — and anyone can verify that on the explorer. Full detail in <a href="04-tokenomics-and-fees.html">Supply, fees &amp; the lock</a>.</p>
 <hr />
 <h2 id="the-short-version">The short version</h2>
 <table>
@@ -94,28 +107,63 @@
 <td>Liquidity locked in code, no exit path</td>
 </tr>
 <tr>
+<td>Snipers feast on the open</td>
+<td>Launch tax starts at 20% and melts to 2% — block-zero sniping doesn't pay</td>
+</tr>
+<tr>
 <td>Hidden or confusing fees</td>
-<td>Flat 1% trade fee, split 50/50, published</td>
+<td>Flat 2% trade fee after launch, split 50/50, published</td>
 </tr>
 <tr>
 <td>Team allocations &amp; presales</td>
-<td>1B fixed supply, everyone buys the same pool</td>
+<td>10M fixed supply, everyone buys the same pool</td>
 </tr>
 </tbody>
 </table>
 <p>That's the whole pitch: <strong>the easiest way to launch fairly, with the tools the pros use, and liquidity nobody can pull.</strong></p>
 <hr />
-      <div class="pn">
+    </article>
+    <div class="pn">
 <a class="prev" href="02-robinhood-chain.html"><div class="dir">← Previous</div><div class="lbl">Robinhood Chain</div></a>
 <a class="next" href="04-tokenomics-and-fees.html"><div class="dir">Next →</div><div class="lbl">Supply, fees & lock</div></a>
 </div>
-    </article>
-    <footer>
-      HoodTech · Say Less · Launch More · Feed The Hood ·
-      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
-      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
-    </footer>
   </main>
 </div>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>Hood.Tech</h4>
+      <p>The docs for the Telegram launchpad on Robinhood Chain. Deploy, lock and earn without leaving the chat.</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="01-introduction.html">What is HoodTech</a></li>
+        <li><a href="02-robinhood-chain.html">Robinhood Chain</a></li>
+        <li><a href="03-why-hoodtech.html">Why launch here</a></li>
+        <li><a href="04-tokenomics-and-fees.html">Supply, fees & lock</a></li>
+        <li><a href="05-bot-guide.html">The bot, step by step</a></li>
+        <li><a href="06-bundles-guide.html">Bundles</a></li>
+        <li><a href="07-selling-and-managing.html">Selling & managing</a></li>
+        <li><a href="08-how-it-works.html">How the engine works</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Telegram Bot ↗</a></li>
+        <li><a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram Community ↗</a></li>
+        <li><a href="https://hood.tech/">Hood.Tech</a></li>
+        <li><a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">X / Twitter ↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 Hood Tech · All liquidity locked, all love kept</span>
+    <span>Not financial advice. Tokens launched via Hood Tech are community assets.</span>
+  </div>
+  <div class="foot-word" aria-hidden="true">Hood.Tech</div>
+</footer>
 </body>
 </html>

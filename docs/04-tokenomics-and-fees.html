@@ -5,19 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Supply, fees &amp; the lock · HoodTech Docs</title>
 <meta name="description" content="Supply, fees &amp; the lock. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta name="theme-color" content="#04080a">
+<meta property="og:title" content="Supply, fees &amp; the lock · HoodTech Docs">
+<meta property="og:description" content="Supply, fees &amp; the lock. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta property="og:site_name" content="HoodTech Docs">
+<meta property="og:image" content="https://hood.tech/underthehood/assets/crew-banner.webp">
 <link rel="icon" type="image/png" href="assets/logo-favicon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
+<div class="grid-bg" aria-hidden="true"></div>
 <div class="nav">
-  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
   <a class="brand" href="index.html">
     <img src="assets/logo-emblem.webp" alt="">
-    <span><b>HoodTech</b> <small>Docs</small></span>
+    <b>Hood<em>.</em>Tech</b> <small>Docs</small>
   </a>
   <div class="spacer"></div>
-  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
-  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="top desk" href="https://hood.tech/#top">← hood.tech</a>
+  <a class="pill pill-ghost desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
   <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
 </div>
 <div class="wrap">
@@ -36,34 +45,46 @@
 <a href="08-how-it-works.html">How the engine works</a>
 </nav>
   <main class="main">
+    <header class="page-head">
+      <div class="kicker">Start here · 04/08</div>
+      <h1>Supply, fees &amp; the lock</h1>
+      <img class="page-char" src="assets/characters/cashcat.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </header>
     <article class="content">
-      <h1 id="04-supply-fees-the-lock">04 — Supply, fees &amp; the lock</h1>
-<p>Every HoodTech token is built from the same blueprint. Nothing here is adjustable per-launch, and nothing is hidden. This page lays out exactly what happens to the supply, exactly how the fees split, and exactly why the liquidity can't be pulled.</p>
+      <p>Every HoodTech token is built from the same blueprint — the same contract, deployed fresh for every launch. Nothing here is adjustable per-launch behind your back, and nothing is hidden. This page lays out exactly what happens to the supply, exactly how the launch tax and fees work, and exactly why the liquidity can't be pulled.</p>
 <p>If you want to check any of it yourself, everything is on-chain and viewable on the <a href="https://robinhoodchain.blockscout.com">Robinhood Chain explorer</a>.</p>
 <hr />
 <h2 id="the-supply">The supply</h2>
 <ul>
-<li><strong>1,000,000,000 tokens.</strong> Fixed. This is the total that will ever exist.</li>
-<li><strong>No minting.</strong> There's no function to create more later.</li>
-<li><strong>No dev allocation.</strong> Not one token is set aside for the team or the creator at deploy time.</li>
+<li><strong>10,000,000 tokens.</strong> Fixed. This is the total that will ever exist.</li>
+<li><strong>No minting.</strong> The supply is minted once, at deploy — there's no function to create more later.</li>
+<li><strong>No dev allocation.</strong> Not one token is set aside for the team at deploy time.</li>
 <li><strong>Starting market cap: 1 ETH.</strong> Every launch opens at the same 1 ETH valuation, so there's a level, predictable starting line.</li>
 </ul>
-<p>The entire billion goes straight into the liquidity pool. Nobody starts holding a pile of tokens the rest of you don't know about.</p>
+<p>The whole 10M goes straight into the liquidity pool at launch. Nobody starts holding a pile of tokens the rest of you don't know about.</p>
 <hr />
 <h2 id="the-lock-why-it-cant-be-rugged">The lock — why it can't be rugged</h2>
-<p>When your token launches, all 1B tokens are placed into <strong>one single Uniswap V3 liquidity position</strong>, and that position is minted directly into a <strong>locker</strong> contract.</p>
-<p>Here's the part that matters: <strong>the locker has no withdrawal function.</strong> There is no "remove liquidity," no "emergency exit," no owner override. It doesn't exist in the code. So the liquidity that backs your token is stuck in the pool permanently — available for people to trade against, but impossible for anyone to pull out and run with.</p>
+<p>When your token launches, the launchpad creates the <strong>Uniswap V2 pair against WETH</strong> and seeds the liquidity in the same launch flow — then that LP is locked.</p>
+<p>Here's the part that matters: <strong>there is no path in the token's code that can pull liquidity out.</strong> Read the contract yourself — the only thing it can ever do to the pool is <em>add</em> tokens to it (a portion of fees can be donated to the pair to raise the floor). There's no "remove liquidity," no emergency exit, and the built-in rescue function explicitly refuses to touch the token itself, so accrued fee tokens can't be pulled and dumped either.</p>
 <ul>
 <li>The <strong>creator</strong> can't rug it.</li>
 <li><strong>HoodTech</strong> can't rug it.</li>
-<li>There's no admin key that can rug it.</li>
+<li>There's no admin lever that can drain the pool.</li>
 </ul>
-<p>This isn't a locking service that "promises" to hold your LP for 6 months. It's a one-way door built into the contract. You can confirm it yourself: look up the position on the explorer and see that it's owned by the locker, and read the locker — there's no way out.</p>
-<p>The only thing that <em>can</em> be taken out of that position is the <strong>trading fees</strong> it earns, which is the whole point of the next section.</p>
+<p>And one more anti-trick baked in: the pair's address is computed and flagged inside the token <strong>at deploy time</strong>, before the pool even exists. The moment trading opens, taxes and MEV protection are already live on that pair — there is no window where a sniper trades a not-yet-flagged pool at 0% tax.</p>
+<hr />
+<h2 id="the-sniper-shield-a-launch-tax-that-melts-away">The sniper shield — a launch tax that melts away</h2>
+<p>For roughly the <strong>first 30 minutes</strong> after launch, trades pay a decaying launch tax:</p>
+<ul>
+<li>Starts at <strong>20%</strong> on buys and sells at the moment trading opens.</li>
+<li>Decays <strong>linearly down to 2%</strong> over 18,000 blocks (Robinhood Chain produces a block about every 100ms, so that's ~30 minutes).</li>
+<li>Once it reaches 2%, the schedule switches itself off and the tax is <strong>locked at 2%</strong>.</li>
+</ul>
+<p>This is what makes block-zero sniping pointless: a bot that buys in the first seconds pays a fee that eats the whole trick, while a human who shows up a few minutes later pays a few percent and falling. The decay is written into the contract — and the one function that can end the schedule early <strong>always snaps the tax down to the final 2%</strong>. It can never be used to freeze a high tax on you.</p>
+<p>On top of that, <strong>same-block sandwich protection (anti-MEV)</strong> is on by default: the same wallet can't buy and sell in the same block, which is exactly the move sandwich bots need.</p>
 <hr />
 <h2 id="the-fees-flat-fixed-and-split-down-the-middle">The fees — flat, fixed, and split down the middle</h2>
-<p>Every trade on your token's pool pays a <strong>1% fee</strong>. That's the standard Uniswap V3 1% fee tier — it comes from traders, and it accumulates in the locked position.</p>
-<p>Because the protocol locker owns that single position, all the fees collect in one place, and they're split <strong>exactly 50/50</strong>:</p>
+<p>After the launch window, every buy and sell pays a flat <strong>2% fee</strong>. The contract collects it in tokens, automatically converts to ETH once a small threshold accrues (0.025% of supply), and splits it <strong>exactly 50/50</strong>:</p>
 <table>
 <thead>
 <tr>
@@ -74,25 +95,30 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>0.5%</strong></td>
+<td><strong>1%</strong></td>
 <td><strong>You, the creator</strong></td>
-<td>Forever. Claimable in ETH.</td>
+<td>Forever. Paid in ETH.</td>
 </tr>
 <tr>
-<td><strong>0.5%</strong></td>
+<td><strong>1%</strong></td>
 <td>HoodTech treasury</td>
 <td>Keeps the lights on.</td>
 </tr>
 </tbody>
 </table>
-<p>So on every $1,000 of volume your token does, $10 is fee — <strong>$5 is yours</strong>, $5 is ours. You claim yours whenever you want, straight from the bot (see <a href="07-selling-and-managing.html#claiming-your-creator-fees">claiming fees</a>).</p>
-<p><strong>This split is not a setting.</strong> It's written into the contract as a fixed constant — a hardcoded 50/50 that no one can change after the fact, not even us. The trade fee percentage isn't configurable either. Flat 1% pool fee, fixed 50/50 split, for the life of the token. What you read here is what every launch gets.</p>
+<p>So on every $1,000 of volume your token does, $20 is fee — <strong>$10 is yours</strong>, $10 is ours. Your share shows up in the bot (see <a href="07-selling-and-managing.html#claiming-your-creator-fees">claiming fees</a>).</p>
+<p>Guardrails written into the code, not into a promise:</p>
+<ul>
+<li><strong>No honeypot, ever.</strong> The fee conversion is wrapped so it can <em>never</em> revert a sell. If the swap route hiccups, your sell still goes through and the fees just retry later.</li>
+<li><strong>The tax is hard-capped at 10% in the contract.</strong> It can be lowered, but no one — not even us — can push it above that line.</li>
+<li><strong>No max wallet. No max transaction. No transfer delay. No blacklist.</strong> Buys and sells are unrestricted.</li>
+</ul>
 <hr />
 <h2 id="the-launch-fee">The launch fee</h2>
 <p>Launching costs a flat <strong>0.0005 ETH</strong>, paid once, at launch. It goes to the HoodTech treasury. That's the only up-front cost besides network gas (which on Robinhood Chain is a few cents).</p>
 <p>A couple of guardrails worth knowing:</p>
 <ul>
-<li>The launch fee can be adjusted by HoodTech over time, but it's <strong>capped in the contract at 0.01 ETH</strong> — it can never quietly balloon past that.</li>
+<li>The launch fee can be adjusted by HoodTech over time, but it's <strong>capped at 0.01 ETH</strong> — it can never quietly balloon past that.</li>
 <li>Any ETH you send <strong>above</strong> the launch fee during a launch isn't lost — it's used for your optional <strong>dev buy</strong> (your own first buy of the token, done in the same transaction). See <a href="05-bot-guide.html#dev-buy--your-own-first-buy">the dev buy</a>.</li>
 </ul>
 <hr />
@@ -108,8 +134,8 @@
 <tbody>
 <tr>
 <td>Total supply</td>
-<td>1,000,000,000</td>
-<td>No — fixed</td>
+<td>10,000,000</td>
+<td>No — minted once, fixed</td>
 </tr>
 <tr>
 <td>Dev/team allocation</td>
@@ -122,24 +148,34 @@
 <td>No — same for all</td>
 </tr>
 <tr>
-<td>Trade fee</td>
-<td>1% per swap</td>
-<td>No — fixed</td>
+<td>Launch tax</td>
+<td>20% → 2%, fading over ~30 min</td>
+<td>Auto — can only ever go down</td>
+</tr>
+<tr>
+<td>Trade fee after that</td>
+<td>2% per swap, buys &amp; sells</td>
+<td>Hard-capped at 10% in code</td>
 </tr>
 <tr>
 <td>Creator's share of fees</td>
-<td>0.5% of volume, forever</td>
-<td>No — hardcoded 50/50</td>
+<td>Half of every fee ≈ 1% of volume, in ETH</td>
+<td>No — 50/50 split</td>
 </tr>
 <tr>
 <td>HoodTech's share</td>
-<td>0.5% of volume</td>
-<td>No — hardcoded 50/50</td>
+<td>The other half</td>
+<td>No — 50/50 split</td>
+</tr>
+<tr>
+<td>Anti-MEV protection</td>
+<td>Same-block sandwich blocking, on</td>
+<td>Can be toggled off if it misfires</td>
 </tr>
 <tr>
 <td>Liquidity</td>
-<td>Locked, no withdrawal path</td>
-<td>No — permanent</td>
+<td>Seeded at launch, locked</td>
+<td>No — no withdrawal path</td>
 </tr>
 <tr>
 <td>Launch fee</td>
@@ -148,19 +184,50 @@
 </tr>
 </tbody>
 </table>
-<p>No hidden allocations, no adjustable tax, no rug lever. That's the deal for every token, every time.</p>
+<p>No hidden allocations, no secret mint, no rug lever. That's the deal for every token, every time.</p>
 <hr />
-      <div class="pn">
+    </article>
+    <div class="pn">
 <a class="prev" href="03-why-hoodtech.html"><div class="dir">← Previous</div><div class="lbl">Why launch here</div></a>
 <a class="next" href="05-bot-guide.html"><div class="dir">Next →</div><div class="lbl">The bot, step by step</div></a>
 </div>
-    </article>
-    <footer>
-      HoodTech · Say Less · Launch More · Feed The Hood ·
-      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
-      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
-    </footer>
   </main>
 </div>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>Hood.Tech</h4>
+      <p>The docs for the Telegram launchpad on Robinhood Chain. Deploy, lock and earn without leaving the chat.</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="01-introduction.html">What is HoodTech</a></li>
+        <li><a href="02-robinhood-chain.html">Robinhood Chain</a></li>
+        <li><a href="03-why-hoodtech.html">Why launch here</a></li>
+        <li><a href="04-tokenomics-and-fees.html">Supply, fees & lock</a></li>
+        <li><a href="05-bot-guide.html">The bot, step by step</a></li>
+        <li><a href="06-bundles-guide.html">Bundles</a></li>
+        <li><a href="07-selling-and-managing.html">Selling & managing</a></li>
+        <li><a href="08-how-it-works.html">How the engine works</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Telegram Bot ↗</a></li>
+        <li><a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram Community ↗</a></li>
+        <li><a href="https://hood.tech/">Hood.Tech</a></li>
+        <li><a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">X / Twitter ↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 Hood Tech · All liquidity locked, all love kept</span>
+    <span>Not financial advice. Tokens launched via Hood Tech are community assets.</span>
+  </div>
+  <div class="foot-word" aria-hidden="true">Hood.Tech</div>
+</footer>
 </body>
 </html>

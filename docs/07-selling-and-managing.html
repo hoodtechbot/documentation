@@ -5,19 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Selling, sweeping &amp; fees · HoodTech Docs</title>
 <meta name="description" content="Selling, sweeping &amp; fees. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta name="theme-color" content="#04080a">
+<meta property="og:title" content="Selling, sweeping &amp; fees · HoodTech Docs">
+<meta property="og:description" content="Selling, sweeping &amp; fees. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta property="og:site_name" content="HoodTech Docs">
+<meta property="og:image" content="https://hood.tech/underthehood/assets/crew-banner.webp">
 <link rel="icon" type="image/png" href="assets/logo-favicon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
+<div class="grid-bg" aria-hidden="true"></div>
 <div class="nav">
-  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
   <a class="brand" href="index.html">
     <img src="assets/logo-emblem.webp" alt="">
-    <span><b>HoodTech</b> <small>Docs</small></span>
+    <b>Hood<em>.</em>Tech</b> <small>Docs</small>
   </a>
   <div class="spacer"></div>
-  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
-  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="top desk" href="https://hood.tech/#top">← hood.tech</a>
+  <a class="pill pill-ghost desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
   <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
 </div>
 <div class="wrap">
@@ -36,9 +45,13 @@
 <a href="08-how-it-works.html">How the engine works</a>
 </nav>
   <main class="main">
+    <header class="page-head">
+      <div class="kicker">Using the bot · 07/08</div>
+      <h1>Selling, sweeping &amp; fees</h1>
+      <img class="page-char flip" src="assets/characters/cashcat.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </header>
     <article class="content">
-      <h1 id="07-selling-sweeping-fees">07 — Selling, sweeping &amp; fees</h1>
-<p>Launching is the start. This page covers everything after: taking profit from your bundle wallets, pulling ETH back into one place, checking what you're holding, claiming your creator fees, and what to do when a wallet runs out of gas.</p>
+      <p>Launching is the start. This page covers everything after: taking profit from your bundle wallets, pulling ETH back into one place, checking what you're holding, claiming your creator fees, and what to do when a wallet runs out of gas.</p>
 <hr />
 <h2 id="selling-a-bundle">Selling a bundle</h2>
 <p>When it's time to take some off the table, send <strong><code>/sellbundle</code></strong>. It walks you through it, all buttons, no typing amounts:</p>
@@ -74,10 +87,10 @@
 <p>Send <strong><code>/balances</code></strong> (or 💼 Wallet → 📊 All wallets) for one clean screen: the ETH in your main wallet, the ETH in every bundle wallet grouped by preset, and a grand total at the bottom. You can also tap through to see your <strong>token holdings</strong> for any specific launch across all your wallets.</p>
 <hr />
 <h2 id="claiming-your-creator-fees">Claiming your creator fees</h2>
-<p>This is the part that pays you. Every trade on your token pays that 1% fee, and <strong>half of it is yours</strong> — accruing quietly whether you're watching or not.</p>
+<p>This is the part that pays you. Every trade on your token pays that 2% fee, and <strong>half of it is yours</strong> — 1% of all volume, converted to ETH and accruing quietly whether you're watching or not.</p>
 <p>Send <strong><code>/mytokens</code></strong> (or tap 🪙 My tokens). For each token you launched, you see its current <strong>market cap</strong> and how much you have <strong>claimable right now</strong> — in ETH and tokens.</p>
-<p>Tap <strong>💸 Collect + claim fees</strong> and the bot pulls the accrued fees out of the pool and sends your share to your main wallet.</p>
-<p>Claim as often or as rarely as you like. The fees keep adding up in the pool until you collect them — there's no deadline and no way to lose them.</p>
+<p>Tap <strong>💸 Collect + claim fees</strong> and the bot collects your accrued fee share and sends it to your main wallet.</p>
+<p>Claim as often or as rarely as you like. The fees keep adding up until you collect them — there's no deadline and no way to lose them.</p>
 <hr />
 <h2 id="quick-recovery-cheat-sheet">Quick recovery cheat-sheet</h2>
 <table>
@@ -115,17 +128,48 @@
 </tbody>
 </table>
 <hr />
-      <div class="pn">
+    </article>
+    <div class="pn">
 <a class="prev" href="06-bundles-guide.html"><div class="dir">← Previous</div><div class="lbl">Bundles</div></a>
 <a class="next" href="08-how-it-works.html"><div class="dir">Next →</div><div class="lbl">How the engine works</div></a>
 </div>
-    </article>
-    <footer>
-      HoodTech · Say Less · Launch More · Feed The Hood ·
-      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
-      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
-    </footer>
   </main>
 </div>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>Hood.Tech</h4>
+      <p>The docs for the Telegram launchpad on Robinhood Chain. Deploy, lock and earn without leaving the chat.</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="01-introduction.html">What is HoodTech</a></li>
+        <li><a href="02-robinhood-chain.html">Robinhood Chain</a></li>
+        <li><a href="03-why-hoodtech.html">Why launch here</a></li>
+        <li><a href="04-tokenomics-and-fees.html">Supply, fees & lock</a></li>
+        <li><a href="05-bot-guide.html">The bot, step by step</a></li>
+        <li><a href="06-bundles-guide.html">Bundles</a></li>
+        <li><a href="07-selling-and-managing.html">Selling & managing</a></li>
+        <li><a href="08-how-it-works.html">How the engine works</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Telegram Bot ↗</a></li>
+        <li><a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram Community ↗</a></li>
+        <li><a href="https://hood.tech/">Hood.Tech</a></li>
+        <li><a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">X / Twitter ↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 Hood Tech · All liquidity locked, all love kept</span>
+    <span>Not financial advice. Tokens launched via Hood Tech are community assets.</span>
+  </div>
+  <div class="foot-word" aria-hidden="true">Hood.Tech</div>
+</footer>
 </body>
 </html>

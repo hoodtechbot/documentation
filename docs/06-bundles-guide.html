@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bundles · HoodTech Docs</title>
+<meta name="description" content="Bundles. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<link rel="icon" type="image/png" href="assets/logo-favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="nav">
+  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <a class="brand" href="index.html">
+    <img src="assets/logo-emblem.webp" alt="">
+    <span><b>HoodTech</b> <small>Docs</small></span>
+  </a>
+  <div class="spacer"></div>
+  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
+  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+</div>
+<div class="wrap">
+  <nav class="sidebar" id="sb">
+<div class="grp">Start here</div>
+<a href="index.html">Overview</a>
+<a href="01-introduction.html">What is HoodTech</a>
+<a href="02-robinhood-chain.html">Robinhood Chain</a>
+<a href="03-why-hoodtech.html">Why launch here</a>
+<a href="04-tokenomics-and-fees.html">Supply, fees & lock</a>
+<div class="grp">Using the bot</div>
+<a href="05-bot-guide.html">The bot, step by step</a>
+<a href="06-bundles-guide.html" class="active">Bundles</a>
+<a href="07-selling-and-managing.html">Selling & managing</a>
+<div class="grp">Under the hood</div>
+<a href="08-how-it-works.html">How the engine works</a>
+</nav>
+  <main class="main">
+    <article class="content">
+      <h1 id="06-bundles">06 — Bundles</h1>
+<p>A <strong>bundle</strong> is a group of wallets that all buy your token at the same moment, right after it launches. Instead of one buy from one wallet, you get many buys from many wallets, fired together — so your side takes a fair position before the crowd arrives.</p>
+<p>This is the tool that separates a launch you control from a launch you just hope goes well. It's also the thing almost no other launchpad gives normal people. Here's how to use it.</p>
+<hr />
+<h2 id="the-idea-in-one-picture">The idea in one picture</h2>
+<ul>
+<li>You set up a <strong>preset</strong> — a named group of wallets (say, 10 of them).</li>
+<li>You <strong>fund</strong> every wallet in that preset with a little ETH, in one tap.</li>
+<li>When you launch, you pick that preset. The instant your token is live, <strong>all 10 wallets buy at once.</strong></li>
+</ul>
+<p>Because they buy immediately and together, your wallets get in at the opening price before snipers and latecomers can crowd the pool. Later you can sell those wallets, top them up, or pull their ETH back out — all from the bot.</p>
+<p>You can have up to <strong>3 presets</strong>, each with up to <strong>20 wallets</strong>. Name them whatever you like ("Main Squad", "Backup", "Degens").</p>
+<hr />
+<h2 id="step-1-open-bundles">Step 1 — Open Bundles</h2>
+<p>From the <strong>💼 Wallet</strong> menu tap <strong>⚡ Bundles</strong>, or send <strong><code>/bundle</code></strong>. You'll see your presets and how many wallets each one holds.</p>
+<p>Tap a preset to open it.</p>
+<hr />
+<h2 id="step-2-put-wallets-in-a-preset">Step 2 — Put wallets in a preset</h2>
+<p>Inside a preset you can build its wallet list two ways:</p>
+<ul>
+<li><strong>✨ Create wallets</strong> — the bot generates fresh wallets for you. It asks how many (1 to 20), makes them, and shows you all their private keys <strong>once</strong> (save them!).</li>
+<li><strong>📥 Import wallets</strong> — paste private keys you already have, <strong>one per line</strong>, up to 20. This replaces the preset's current wallets.</li>
+</ul>
+<p>Other things you can do in a preset:</p>
+<ul>
+<li><strong>✏️ Rename</strong> — give it a friendly name (up to 24 characters).</li>
+<li><strong>🔑 Export keys</strong> — reveal all the preset's keys once, to back them up.</li>
+<li><strong>🗑 Clear</strong> — empty the preset.</li>
+</ul>
+<hr />
+<h2 id="step-3-fund-the-wallets-one-tap">Step 3 — Fund the wallets (one tap)</h2>
+<p>Empty wallets can't buy. Open the preset and tap <strong>💧 Fund from main</strong>. The bot asks how much ETH to send to <strong>each</strong> wallet (for example <code>0.03</code>), then sends it from your main wallet to all of them at once.</p>
+<p>As it funds, you get a <strong>live progress board</strong> — a row of dots that turn from 🔴 to 🟢 as each wallet is funded.</p>
+<blockquote>
+<p><strong>What the dots mean</strong> (you'll see these on every batch action): 🔴 working, 🟢 done, ❌ failed, ⛽ out of gas, ⚪ nothing to do / skipped.</p>
+</blockquote>
+<p>Now the wallets hold ETH and are ready to buy.</p>
+<hr />
+<h2 id="step-4-launch-with-the-bundle">Step 4 — Launch with the bundle</h2>
+<p>Start a launch as normal (<code>/launch</code> → name → symbol). At the buy-mode step, pick <strong>⚡ Bundle</strong>.</p>
+<ul>
+<li>If you have more than one preset with wallets, the bot asks <strong>which preset</strong> to use.</li>
+<li>Then it asks <strong>how much ETH each wallet should buy with</strong> (for example <code>0.01</code>).</li>
+</ul>
+<p>The confirmation card then shows the bundle clearly: which preset, how much per wallet, and <strong>how many wallets are actually ready to buy</strong> versus underfunded. If some wallets are short, it tells you and offers a <strong>💧 Fund bundle wallets</strong> button so you can top them up before firing. Underfunded wallets are simply skipped — they don't break the launch.</p>
+<p>Tap <strong>✅ LAUNCH</strong>. The bot launches your token, then immediately fires the buys from every funded wallet — and you watch them land on the live progress board.</p>
+<p>When it's done, the LIVE message includes a bundle line — how many wallets bought, how many were skipped, how much each spent.</p>
+<p>Your side is now holding, at the opening price, before the wider market got a look. That's the whole point.</p>
+<hr />
+<h2 id="after-the-launch">After the launch</h2>
+<p>Your bundle wallets now hold tokens. When you want to take profit or wind down, you've got:</p>
+<ul>
+<li><strong>Sell the bundle</strong> — sell a chosen % of every wallet's holdings back to ETH.</li>
+<li><strong>Sweep the ETH out</strong> — pull all the ETH from the wallets into one place.</li>
+<li><strong>Check balances</strong> — see ETH and token holdings across every wallet.</li>
+</ul>
+<p>All three are covered on the next page.</p>
+<hr />
+      <div class="pn">
+<a class="prev" href="05-bot-guide.html"><div class="dir">← Previous</div><div class="lbl">The bot, step by step</div></a>
+<a class="next" href="07-selling-and-managing.html"><div class="dir">Next →</div><div class="lbl">Selling & managing</div></a>
+</div>
+    </article>
+    <footer>
+      HoodTech · Say Less · Launch More · Feed The Hood ·
+      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
+      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

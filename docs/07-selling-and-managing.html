@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selling, sweeping &amp; fees · HoodTech Docs</title>
+<meta name="description" content="Selling, sweeping &amp; fees. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<link rel="icon" type="image/png" href="assets/logo-favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="nav">
+  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <a class="brand" href="index.html">
+    <img src="assets/logo-emblem.webp" alt="">
+    <span><b>HoodTech</b> <small>Docs</small></span>
+  </a>
+  <div class="spacer"></div>
+  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
+  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+</div>
+<div class="wrap">
+  <nav class="sidebar" id="sb">
+<div class="grp">Start here</div>
+<a href="index.html">Overview</a>
+<a href="01-introduction.html">What is HoodTech</a>
+<a href="02-robinhood-chain.html">Robinhood Chain</a>
+<a href="03-why-hoodtech.html">Why launch here</a>
+<a href="04-tokenomics-and-fees.html">Supply, fees & lock</a>
+<div class="grp">Using the bot</div>
+<a href="05-bot-guide.html">The bot, step by step</a>
+<a href="06-bundles-guide.html">Bundles</a>
+<a href="07-selling-and-managing.html" class="active">Selling & managing</a>
+<div class="grp">Under the hood</div>
+<a href="08-how-it-works.html">How the engine works</a>
+</nav>
+  <main class="main">
+    <article class="content">
+      <h1 id="07-selling-sweeping-fees">07 — Selling, sweeping &amp; fees</h1>
+<p>Launching is the start. This page covers everything after: taking profit from your bundle wallets, pulling ETH back into one place, checking what you're holding, claiming your creator fees, and what to do when a wallet runs out of gas.</p>
+<hr />
+<h2 id="selling-a-bundle">Selling a bundle</h2>
+<p>When it's time to take some off the table, send <strong><code>/sellbundle</code></strong>. It walks you through it, all buttons, no typing amounts:</p>
+<ol>
+<li><strong>Pick the token</strong> you want to sell.</li>
+<li><strong>Pick the preset</strong> whose wallets should sell.</li>
+<li><strong>Sell all wallets, or pick one.</strong> The list shows how much of the token each wallet is holding.</li>
+<li><strong>Pick a percentage</strong> — 10%, 25%, 50%, 75%, or 100% of each wallet's balance.</li>
+</ol>
+<p>Each wallet sells its share back to <strong>native ETH</strong>, kept in that wallet. You watch the live 🔴→🟢 board as they go, and the result lists every sell transaction (tap to view on the scanner) and the total ETH you got.</p>
+<blockquote>
+<p><strong>Slippage floor.</strong> Your sells are protected by your slippage setting (default 15%, change it in 💼 Wallet → ⚙️ Slippage). It puts a floor under the sale so a sell can't go through at some crazy low price. If the price would move more than your tolerance, that sell reverts instead of dumping.</p>
+</blockquote>
+<hr />
+<h2 id="when-a-wallet-is-out-of-gas-and-how-to-fix-it">When a wallet is "out of gas" (and how to fix it)</h2>
+<p>Selling costs a little gas, paid in ETH from the <em>same wallet</em> that's selling. If a bundle wallet holds tokens but has spent all its ETH, it can't pay for its own sell. The bot doesn't silently fail — it flags those wallets clearly with the ⛽ symbol and tells you exactly what happened.</p>
+<p>The fix is two taps, right there in the result:</p>
+<ol>
+<li>Tap <strong>⛽ Top up gas.</strong> The bot tops up <strong>only</strong> the wallets that need it, bringing each up to a small gas balance (it leaves already-funded wallets alone, so you don't waste ETH).</li>
+<li>Tap <strong>🔁 Retry failed.</strong> It re-runs the sell for just those wallets.</li>
+</ol>
+<p>That's the whole recovery loop: <strong>⛽ Top up → 🔁 Retry.</strong> Nothing gets stuck, nothing is lost — a wallet that couldn't sell just needs a few cents of gas and another go.</p>
+<hr />
+<h2 id="sweeping-eth-out">Sweeping ETH out</h2>
+<p>Once your wallets hold ETH (from selling, or leftover funding), you'll want it in one place. Send <strong><code>/sweepbundle</code></strong>:</p>
+<ol>
+<li><strong>Pick the preset.</strong></li>
+<li><strong>Pick a destination</strong> — your <strong>main wallet</strong>, or <strong>any external address</strong> you paste in.</li>
+</ol>
+<p>The bot moves the ETH out of every wallet in the preset to that one destination, leaving each wallet just enough to cover its own transfer. You get a linked list of every transfer and the total swept.</p>
+<hr />
+<h2 id="checking-your-balances">Checking your balances</h2>
+<p>Send <strong><code>/balances</code></strong> (or 💼 Wallet → 📊 All wallets) for one clean screen: the ETH in your main wallet, the ETH in every bundle wallet grouped by preset, and a grand total at the bottom. You can also tap through to see your <strong>token holdings</strong> for any specific launch across all your wallets.</p>
+<hr />
+<h2 id="claiming-your-creator-fees">Claiming your creator fees</h2>
+<p>This is the part that pays you. Every trade on your token pays that 1% fee, and <strong>half of it is yours</strong> — accruing quietly whether you're watching or not.</p>
+<p>Send <strong><code>/mytokens</code></strong> (or tap 🪙 My tokens). For each token you launched, you see its current <strong>market cap</strong> and how much you have <strong>claimable right now</strong> — in ETH and tokens.</p>
+<p>Tap <strong>💸 Collect + claim fees</strong> and the bot pulls the accrued fees out of the pool and sends your share to your main wallet.</p>
+<p>Claim as often or as rarely as you like. The fees keep adding up in the pool until you collect them — there's no deadline and no way to lose them.</p>
+<hr />
+<h2 id="quick-recovery-cheat-sheet">Quick recovery cheat-sheet</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A sell says a wallet is ⛽ out of gas</td>
+<td>Tap <strong>⛽ Top up gas</strong>, then <strong>🔁 Retry failed</strong></td>
+</tr>
+<tr>
+<td>A sell was rejected for price movement</td>
+<td>Raise your <strong>⚙️ Slippage</strong> a little and retry</td>
+</tr>
+<tr>
+<td>Bundle wallets underfunded before launch</td>
+<td>Tap <strong>💧 Fund bundle wallets</strong> on the confirm card</td>
+</tr>
+<tr>
+<td>Want your ETH back in one wallet</td>
+<td><strong><code>/sweepbundle</code></strong> → to main wallet</td>
+</tr>
+<tr>
+<td>Not sure what you're holding</td>
+<td><strong><code>/balances</code></strong></td>
+</tr>
+<tr>
+<td>Ready to get paid</td>
+<td><strong><code>/mytokens</code></strong> → 💸 Collect + claim fees</td>
+</tr>
+</tbody>
+</table>
+<hr />
+      <div class="pn">
+<a class="prev" href="06-bundles-guide.html"><div class="dir">← Previous</div><div class="lbl">Bundles</div></a>
+<a class="next" href="08-how-it-works.html"><div class="dir">Next →</div><div class="lbl">How the engine works</div></a>
+</div>
+    </article>
+    <footer>
+      HoodTech · Say Less · Launch More · Feed The Hood ·
+      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
+      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

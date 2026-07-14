@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is HoodTech · HoodTech Docs</title>
+<meta name="description" content="What is HoodTech. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<link rel="icon" type="image/png" href="assets/logo-favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="nav">
+  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <a class="brand" href="index.html">
+    <img src="assets/logo-emblem.webp" alt="">
+    <span><b>HoodTech</b> <small>Docs</small></span>
+  </a>
+  <div class="spacer"></div>
+  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
+  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+</div>
+<div class="wrap">
+  <nav class="sidebar" id="sb">
+<div class="grp">Start here</div>
+<a href="index.html">Overview</a>
+<a href="01-introduction.html" class="active">What is HoodTech</a>
+<a href="02-robinhood-chain.html">Robinhood Chain</a>
+<a href="03-why-hoodtech.html">Why launch here</a>
+<a href="04-tokenomics-and-fees.html">Supply, fees & lock</a>
+<div class="grp">Using the bot</div>
+<a href="05-bot-guide.html">The bot, step by step</a>
+<a href="06-bundles-guide.html">Bundles</a>
+<a href="07-selling-and-managing.html">Selling & managing</a>
+<div class="grp">Under the hood</div>
+<a href="08-how-it-works.html">How the engine works</a>
+</nav>
+  <main class="main">
+    <article class="content">
+      <h1 id="01-what-is-hoodtech">01 — What is HoodTech</h1>
+<p>HoodTech is a token launcher that lives inside Telegram. You message a bot, answer two questions (name and symbol), and it deploys a real ERC-20 token with a live, tradeable pool on Robinhood Chain. The whole thing takes about a minute.</p>
+<p>There's no app to install, no seed phrase to scribble down before you can do anything, and no browser wallet to fight with. If you can send a Telegram message, you can launch a token.</p>
+<hr />
+<h2 id="what-you-actually-get">What you actually get</h2>
+<p>Every token that comes out of HoodTech is built the same way, on purpose. No surprises, no hidden switches:</p>
+<ul>
+<li><strong>1,000,000,000 fixed supply.</strong> That's it. No minting more later, no secret dev allocation sitting in a wallet.</li>
+<li><strong>Zero tax.</strong> Buys and sells aren't taxed by the token itself.</li>
+<li><strong>Zero owner powers.</strong> Once it's live, nobody can pause it, blacklist you, or change the rules. There's no "owner" holding the keys.</li>
+<li><strong>Liquidity locked forever.</strong> The entire supply goes straight into a locked liquidity pool that has no withdrawal path. Nobody can pull the rug — not even us. (More on exactly how in <a href="04-tokenomics-and-fees.html">Supply, fees &amp; the lock</a>.)</li>
+<li><strong>You earn on every trade.</strong> Every swap pays a 1% fee. Half of that — 0.5% of all trading volume — is yours, forever, claimable in ETH.</li>
+</ul>
+<p>The launch itself costs <strong>0.0005 ETH</strong> plus gas. Robinhood Chain gas is cheap, so a full launch is a few cents.</p>
+<hr />
+<h2 id="who-its-for">Who it's for</h2>
+<p><strong>First-time launchers.</strong> You've got an idea and a name. You don't want to learn Uniswap, tick spacing, or how to lock liquidity. Type, tap, live.</p>
+<p><strong>People who want a fair start.</strong> No presale, no team tokens, no wallet that quietly holds 20% of supply waiting to dump. Everyone including the creator buys from the same pool at the same price.</p>
+<p><strong>Anyone who's been rugged before.</strong> The liquidity is locked with no exit. That's not a promise in a Telegram post — it's how the contract is built. See <a href="04-tokenomics-and-fees.html#the-lock-why-it-cant-be-rugged">the lock</a>.</p>
+<hr />
+<h2 id="the-three-step-version">The three-step version</h2>
+<ol>
+<li><strong>Make a wallet</strong> inside the bot (or import one you already have).</li>
+<li><strong>Fund it</strong> with a little ETH on Robinhood Chain.</li>
+<li><strong>Launch.</strong> Name, symbol, tap. Your token is live and trading.</li>
+</ol>
+<p>That's the whole thing. The next pages go deeper — the chain, the fee split, and a full walkthrough of the bot — but if you only remember one thing: <em>say less, launch more.</em></p>
+<hr />
+      <div class="pn">
+<a class="prev" href="index.html"><div class="dir">← Previous</div><div class="lbl">Overview</div></a>
+<a class="next" href="02-robinhood-chain.html"><div class="dir">Next →</div><div class="lbl">Robinhood Chain</div></a>
+</div>
+    </article>
+    <footer>
+      HoodTech · Say Less · Launch More · Feed The Hood ·
+      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
+      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

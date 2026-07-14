@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robinhood Chain · HoodTech Docs</title>
+<meta name="description" content="Robinhood Chain. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<link rel="icon" type="image/png" href="assets/logo-favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="nav">
+  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <a class="brand" href="index.html">
+    <img src="assets/logo-emblem.webp" alt="">
+    <span><b>HoodTech</b> <small>Docs</small></span>
+  </a>
+  <div class="spacer"></div>
+  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
+  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+</div>
+<div class="wrap">
+  <nav class="sidebar" id="sb">
+<div class="grp">Start here</div>
+<a href="index.html">Overview</a>
+<a href="01-introduction.html">What is HoodTech</a>
+<a href="02-robinhood-chain.html" class="active">Robinhood Chain</a>
+<a href="03-why-hoodtech.html">Why launch here</a>
+<a href="04-tokenomics-and-fees.html">Supply, fees & lock</a>
+<div class="grp">Using the bot</div>
+<a href="05-bot-guide.html">The bot, step by step</a>
+<a href="06-bundles-guide.html">Bundles</a>
+<a href="07-selling-and-managing.html">Selling & managing</a>
+<div class="grp">Under the hood</div>
+<a href="08-how-it-works.html">How the engine works</a>
+</nav>
+  <main class="main">
+    <article class="content">
+      <h1 id="02-robinhood-chain">02 — Robinhood Chain</h1>
+<p>HoodTech launches tokens on <strong>Robinhood Chain</strong>, a Layer-2 network. If "Layer-2" means nothing to you, here's the short version.</p>
+<hr />
+<h2 id="what-a-layer-2-is-without-the-jargon">What a Layer-2 is, without the jargon</h2>
+<p>Ethereum is the main road. It's secure and everyone trusts it, but at busy times it's slow and the toll (gas) gets expensive. A Layer-2 is an express lane built on top of that road. It runs its own fast, cheap traffic and then periodically settles everything back down to Ethereum for security.</p>
+<p>So you get two things at once:</p>
+<ul>
+<li><strong>Cheap and fast</strong> — transactions confirm in seconds and cost a fraction of a cent.</li>
+<li><strong>Backed by Ethereum</strong> — the L2 inherits Ethereum's security instead of inventing its own.</li>
+</ul>
+<p>Robinhood Chain is one of these express lanes. It's built on the Arbitrum technology stack, uses <strong>ETH for gas</strong> (no weird gas token to go buy first), and it's fast enough that a launch — deploying a token, creating a pool, locking the liquidity — all happens in one quick transaction.</p>
+<hr />
+<h2 id="why-launch-here">Why launch here</h2>
+<p>A new token needs three things to feel legit on day one: cheap trades, instant confirmations, and a block explorer people can check. Robinhood Chain has all three.</p>
+<ul>
+<li><strong>Cheap trades keep your chart alive.</strong> On expensive chains, small buyers get priced out by gas. Here a buy costs pennies, so more people actually trade — and a token with real trades looks a lot better than one with three transactions and a flat line.</li>
+<li><strong>Fast confirmations matter at launch.</strong> The first minutes are chaos. Instant blocks mean your launch and the first buys land quickly and predictably instead of getting stuck.</li>
+<li><strong>A real explorer builds trust.</strong> Every launch links straight to the Blockscout scanner so anyone can verify the token, the pool, and the locked liquidity themselves.</li>
+</ul>
+<hr />
+<h2 id="the-details-for-the-curious">The details (for the curious)</h2>
+<p>You don't need any of this to launch — the bot handles it — but here it is for the people who like to check:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Network</strong></td>
+<td>Robinhood Chain (mainnet)</td>
+</tr>
+<tr>
+<td><strong>Chain ID</strong></td>
+<td>4663</td>
+</tr>
+<tr>
+<td><strong>Gas token</strong></td>
+<td>ETH</td>
+</tr>
+<tr>
+<td><strong>Built on</strong></td>
+<td>Arbitrum stack (Layer-2)</td>
+</tr>
+<tr>
+<td><strong>DEX</strong></td>
+<td>Uniswap V3 (canonical deployment)</td>
+</tr>
+<tr>
+<td><strong>Explorer</strong></td>
+<td><a href="https://robinhoodchain.blockscout.com">robinhoodchain.blockscout.com</a></td>
+</tr>
+</tbody>
+</table>
+<p>Every HoodTech token pairs against <strong>WETH</strong> in a Uniswap V3 pool. That's the same battle-tested DEX millions of people already use — we didn't invent our own exchange, we just make launching on the real one dead simple.</p>
+<hr />
+<h2 id="getting-eth-onto-the-chain">Getting ETH onto the chain</h2>
+<p>To launch, your bot wallet needs a little ETH <strong>on Robinhood Chain</strong> (not on Ethereum mainnet — they're separate lanes). You bridge or send ETH to your bot wallet address, and once it shows up, you're ready. The <a href="05-bot-guide.html#step-2--fund-your-wallet">bot guide</a> walks through this.</p>
+<hr />
+      <div class="pn">
+<a class="prev" href="01-introduction.html"><div class="dir">← Previous</div><div class="lbl">What is HoodTech</div></a>
+<a class="next" href="03-why-hoodtech.html"><div class="dir">Next →</div><div class="lbl">Why launch here</div></a>
+</div>
+    </article>
+    <footer>
+      HoodTech · Say Less · Launch More · Feed The Hood ·
+      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
+      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

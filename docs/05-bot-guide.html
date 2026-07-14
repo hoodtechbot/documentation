@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The bot, step by step · HoodTech Docs</title>
+<meta name="description" content="The bot, step by step. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<link rel="icon" type="image/png" href="assets/logo-favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="nav">
+  <button class="menu-btn" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <a class="brand" href="index.html">
+    <img src="assets/logo-emblem.webp" alt="">
+    <span><b>HoodTech</b> <small>Docs</small></span>
+  </a>
+  <div class="spacer"></div>
+  <a class="top desk" href="https://hood.tech" target="_blank" rel="noopener">← hood.tech</a>
+  <a class="pill desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+</div>
+<div class="wrap">
+  <nav class="sidebar" id="sb">
+<div class="grp">Start here</div>
+<a href="index.html">Overview</a>
+<a href="01-introduction.html">What is HoodTech</a>
+<a href="02-robinhood-chain.html">Robinhood Chain</a>
+<a href="03-why-hoodtech.html">Why launch here</a>
+<a href="04-tokenomics-and-fees.html">Supply, fees & lock</a>
+<div class="grp">Using the bot</div>
+<a href="05-bot-guide.html" class="active">The bot, step by step</a>
+<a href="06-bundles-guide.html">Bundles</a>
+<a href="07-selling-and-managing.html">Selling & managing</a>
+<div class="grp">Under the hood</div>
+<a href="08-how-it-works.html">How the engine works</a>
+</nav>
+  <main class="main">
+    <article class="content">
+      <h1 id="05-the-bot-step-by-step">05 — The bot, step by step</h1>
+<p>This is the full walkthrough, from opening the bot to a live token. Nothing here is complicated — it's a chat that asks you a couple of questions. Follow along in order and you'll have launched by the end.</p>
+<p>Bot: <strong><a href="https://t.me/HoodTechBot">@HoodTechBot</a></strong></p>
+<blockquote>
+<p>Everything to do with your wallet and launches happens in a <strong>direct message</strong> with the bot, never in a group. If you try a wallet action in a group, the bot will politely tell you to DM it instead.</p>
+</blockquote>
+<hr />
+<h2 id="step-1-open-the-bot-with-start">Step 1 — Open the bot with <code>/start</code></h2>
+<p>Send <strong><code>/start</code></strong> to the bot. Up comes the main panel: a quick summary of what you get, and the main menu buttons.</p>
+<p>The four buttons are your whole world:</p>
+<ul>
+<li><strong>🚀 Launch a token</strong> — start a new launch.</li>
+<li><strong>💼 Wallet</strong> — your main wallet: create, import, export, fund, plus bundles and settings.</li>
+<li><strong>🪙 My tokens</strong> — every token you've launched, its market cap, and your fees to claim.</li>
+<li><strong>❓ How it works</strong> — the built-in help, same info as these docs but shorter.</li>
+</ul>
+<p>You can also type commands directly any time: <code>/launch</code>, <code>/wallet</code>, <code>/bundle</code>, <code>/mytokens</code>, <code>/help</code>, and a few more listed at the end.</p>
+<hr />
+<h2 id="step-2-fund-your-wallet">Step 2 — Fund your wallet</h2>
+<p>Before you can launch you need a wallet with a little ETH in it. Tap <strong>💼 Wallet</strong>.</p>
+<p>If you don't have one yet, you'll see <strong>✨ Create wallet</strong> and <strong>📥 Import wallet (PK)</strong>.</p>
+<h3 id="create-a-fresh-wallet">Create a fresh wallet</h3>
+<p>Tap <strong>✨ Create wallet</strong>. The bot makes a brand-new wallet for you and shows your <strong>private key once</strong>, in a hidden (tap-to-reveal) message that <strong>auto-deletes after 60 seconds</strong>.</p>
+<blockquote>
+<p><strong>Save that key.</strong> Copy it into a password manager or somewhere safe <em>right now</em>, before it disappears. It's your only way to recover this wallet if you ever need it outside the bot.</p>
+</blockquote>
+<h3 id="or-import-a-wallet-you-already-have">Or import a wallet you already have</h3>
+<p>Prefer to use an existing wallet? Tap <strong>📥 Import wallet (PK)</strong> and paste its private key (starts with <code>0x</code>, 64 characters). The bot reads it and <strong>deletes your message immediately</strong> so the key doesn't sit in the chat history.</p>
+<h3 id="now-send-it-eth">Now send it ETH</h3>
+<p>Your Wallet screen shows your address and your balance. Send some ETH <strong>on Robinhood Chain</strong> to that address. Tap the address to copy it.</p>
+<p>A launch costs 0.0005 ETH plus gas, so even a small amount is enough to get going. If you plan to do a dev buy or a bundle, add a bit more to cover those buys.</p>
+<hr />
+<h2 id="step-3-launch-a-token">Step 3 — Launch a token</h2>
+<p>Tap <strong>🚀 Launch a token</strong> (or send <code>/launch</code>).</p>
+<h3 id="3a-name-it">3a. Name it</h3>
+<p>The bot asks for the <strong>token name</strong> (up to 32 characters). Type it and send.</p>
+<h3 id="3b-give-it-a-symbol">3b. Give it a symbol</h3>
+<p>Next it asks for the <strong>symbol</strong> — the short ticker, up to 10 letters/numbers, like <code>HOOD</code>. Type it and send.</p>
+<h3 id="3c-choose-how-you-want-to-buy-at-launch">3c. Choose how you want to buy at launch</h3>
+<p>Now the bot asks how you want to open. Three choices:</p>
+<ul>
+<li><strong>💸 Dev buy</strong> — one buy from <em>your</em> main wallet, done in the <em>same transaction</em> as the launch. You're the first buyer, guaranteed.</li>
+<li><strong>⚡ Bundle</strong> — a whole group of your wallets buys at once, right after the token goes live. This is the multi-wallet play — full details on the <a href="06-bundles-guide.html">Bundles page</a>.</li>
+<li><strong>🚫 No buy</strong> — just launch it, no opening buy.</li>
+</ul>
+<p>You can also tap <strong>✏️ Name</strong> or <strong>✏️ Symbol</strong> here to fix a typo before going further.</p>
+<h4 id="dev-buy-your-own-first-buy">Dev buy — your own first buy</h4>
+<p>If you pick <strong>💸 Dev buy</strong>, the bot asks how much ETH to buy with. Send an amount (for example <code>0.001</code>). This ETH is swapped for your token <em>inside the launch transaction</em>, so no one can slip in ahead of you. The tokens land in your main wallet.</p>
+<h3 id="3d-check-the-confirmation-card-and-launch">3d. Check the confirmation card and launch</h3>
+<p>Whatever you picked, the bot shows a <strong>confirmation card</strong> with everything laid out: name, symbol, the 1 ETH starting market cap, the 1B supply, the 1% trade fee (0.5% to you), the launch fee, your buy details, and the total ETH you need versus what you have.</p>
+<p>If your wallet is short on ETH, the card tells you plainly — "Main wallet can't cover the launch fee + gas" — and gives you a <strong>💼 Fund main wallet</strong> button instead of the launch button. Top it up, then come back.</p>
+<p>When everything's good, tap <strong>✅ LAUNCH</strong>. The bot works through it — deploy the token, create the pool, lock the liquidity, and do your dev buy if you asked for one — and posts the result.</p>
+<h3 id="3e-youre-live">3e. You're live</h3>
+<p>Up comes the <strong>"🎉 [Name] ($SYMBOL) is LIVE!"</strong> message with:</p>
+<ul>
+<li>Your <strong>contract address (CA)</strong> — tap to copy, this is what you share.</li>
+<li>The <strong>pool address</strong>.</li>
+<li>If you did a dev buy, how many tokens you got.</li>
+<li>Links to the <strong>Scanner</strong>, the <strong>launch transaction</strong>, and <strong>DexScreener</strong>.</li>
+</ul>
+<p>That's it. Your token is trading. Share the CA and let the hood eat.</p>
+<hr />
+<h2 id="the-wallet-menu-one-more-time">The Wallet menu, one more time</h2>
+<p>For reference, here's everything the <strong>💼 Wallet</strong> menu holds once you have a wallet:</p>
+<ul>
+<li><strong>🔑 Export private key</strong> — reveals your key once (auto-deletes in 60s).</li>
+<li><strong>♻️ Replace wallet</strong> — swap in a brand-new wallet. Type <code>REPLACE</code> to confirm. <strong>Export the old key first if it holds funds</strong> — the old key is removed from the bot.</li>
+<li><strong>📥 Import wallet (PK)</strong> — bring in an existing wallet.</li>
+<li><strong>⚡ Bundles</strong> — your bundle presets (see <a href="06-bundles-guide.html">next page</a>).</li>
+<li><strong>📊 All wallets</strong> — one screen with the ETH in your main wallet and every bundle wallet, plus a grand total.</li>
+<li><strong>⚙️ Slippage</strong> — your sell-side safety setting (default 15%). It puts a floor under bundle sells so a sale can't dump to near-zero. Send a number from 0.1 to 50.</li>
+</ul>
+<hr />
+<h2 id="all-the-commands">All the commands</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/start</code></td>
+<td>Open the main menu</td>
+</tr>
+<tr>
+<td><code>/launch</code></td>
+<td>Start a new token launch</td>
+</tr>
+<tr>
+<td><code>/wallet</code></td>
+<td>Your main wallet (create / import / export / slippage)</td>
+</tr>
+<tr>
+<td><code>/bundle</code></td>
+<td>Your bundle presets</td>
+</tr>
+<tr>
+<td><code>/sellbundle</code></td>
+<td>Sell a % of your bundle wallets' tokens</td>
+</tr>
+<tr>
+<td><code>/sweepbundle</code></td>
+<td>Move bundle wallets' ETH into one wallet</td>
+</tr>
+<tr>
+<td><code>/balances</code></td>
+<td>ETH across all your wallets</td>
+</tr>
+<tr>
+<td><code>/mytokens</code></td>
+<td>Your launches, market caps, and fee claims</td>
+</tr>
+<tr>
+<td><code>/help</code></td>
+<td>The built-in how-it-works</td>
+</tr>
+</tbody>
+</table>
+<hr />
+      <div class="pn">
+<a class="prev" href="04-tokenomics-and-fees.html"><div class="dir">← Previous</div><div class="lbl">Supply, fees & lock</div></a>
+<a class="next" href="06-bundles-guide.html"><div class="dir">Next →</div><div class="lbl">Bundles</div></a>
+</div>
+    </article>
+    <footer>
+      HoodTech · Say Less · Launch More · Feed The Hood ·
+      <a href="https://hood.tech" target="_blank" rel="noopener">hood.tech</a> ·
+      <a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot</a>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

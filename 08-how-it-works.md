@@ -6,11 +6,13 @@ You don't need to read this page to use HoodTech. Everything in here is handled 
 
 ## The pieces
 
-HoodTech is really two things working together:
+HoodTech is really a shared engine with two front doors:
 
-**The contracts** — the on-chain code that deploys your token, builds the pool, locks the liquidity, and holds the fees. This is public and permanent. Once it's out there, it runs by itself; nobody can reach in and change how a launched token behaves. This is what makes "rug-proof" and "fixed 50/50 fees" true facts rather than promises — they're baked into code anyone can read on the explorer.
+**The contracts** — the on-chain code that deploys your token, builds the pool, locks the liquidity, and routes the fees. This is public and permanent. Once it's out there, it runs by itself; nobody can reach in and change how a launched token behaves. This is what makes "rug-proof" and "fixed 50/50 fees" true facts rather than promises — they're baked into code anyone can read on the explorer.
 
-**The bot** — the friendly layer you actually talk to. It manages your wallets, walks you through a launch, and translates "tap this button" into the right on-chain transactions. It never has the power to change your token's rules — it just drives the same public contracts you could call yourself, if you wanted to do it the hard way.
+**The two front doors** — the same engine is driven by the **Telegram bot** *and* by the **HoodFUN web app** ([fun.hood.tech](https://fun.hood.tech)). Both are just friendly layers that translate "tap this button" into the right on-chain transactions. Neither can change your token's rules — they drive the same public contracts you could call yourself, if you wanted to do it the hard way. Whichever door you use, the launch, the lock and the fee split are identical.
+
+**The fee router** — the piece that makes it *community-owned*. Every coin's trade fee accrues, converts to ETH, and splits in two: half to the coin's creator, half to **$HOT holders**. That routing is on-chain and identical for a bot launch and a HoodFUN launch — no human decides who gets what. ([The $HOT fee share →](10-hot-community.md))
 
 ---
 

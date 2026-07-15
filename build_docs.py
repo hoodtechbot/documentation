@@ -34,13 +34,18 @@ PAGES = [
     ("01-introduction.md",        "01-introduction.html",       "What is HoodTech",      "Start here"),
     ("02-robinhood-chain.md",     "02-robinhood-chain.html",    "Robinhood Chain",       "Start here"),
     ("03-why-hoodtech.md",        "03-why-hoodtech.html",       "Why launch here",       "Start here"),
-    ("04-tokenomics-and-fees.md", "04-tokenomics-and-fees.html","Supply, fees & lock",   "Start here"),
-    ("05-bot-guide.md",           "05-bot-guide.html",          "The bot, step by step", "Using the bot"),
-    ("06-bundles-guide.md",       "06-bundles-guide.html",      "Bundles",               "Using the bot"),
-    ("07-selling-and-managing.md","07-selling-and-managing.html","Selling & managing",   "Using the bot"),
+    ("10-hot-community.md",       "10-hot-community.html",       "$HOT & the fee share",  "$HOT & fees"),
+    ("04-tokenomics-and-fees.md", "04-tokenomics-and-fees.html","Supply, fees & lock",   "$HOT & fees"),
+    ("20-hoodfun.md",             "20-hoodfun.html",            "What is HoodFUN",       "HoodFUN (web)"),
+    ("21-hoodfun-how.md",         "21-hoodfun-how.html",        "How the launchpad works","HoodFUN (web)"),
+    ("22-hoodfun-create.md",      "22-hoodfun-create.html",     "Create a coin",         "HoodFUN (web)"),
+    ("23-hoodfun-trade.md",       "23-hoodfun-trade.html",      "Trade on the board",    "HoodFUN (web)"),
+    ("05-bot-guide.md",           "05-bot-guide.html",          "The bot, step by step", "Telegram bot"),
+    ("06-bundles-guide.md",       "06-bundles-guide.html",      "Bundles",               "Telegram bot"),
+    ("07-selling-and-managing.md","07-selling-and-managing.html","Selling & managing",   "Telegram bot"),
     ("08-how-it-works.md",        "08-how-it-works.html",       "How the engine works",  "Under the hood"),
 ]
-GROUPS = ["Start here", "Using the bot", "Under the hood"]
+GROUPS = ["Start here", "$HOT & fees", "HoodFUN (web)", "Telegram bot", "Under the hood"]
 
 # Per-chapter character accent: html file -> (asset, extra css class).
 # Solo cutouts only — the five hero characters are never recomposed as a group;
@@ -49,9 +54,14 @@ HERO = {
     "01-introduction.html":         ("assets/characters/hoppy.webp", ""),
     "02-robinhood-chain.html":      ("assets/characters/doginhood.webp", ""),
     "03-why-hoodtech.html":         ("assets/characters/unc.webp", ""),
-    "04-tokenomics-and-fees.html":  ("assets/characters/cashcat.webp", ""),
-    "05-bot-guide.html":            ("assets/characters/rhpepe.webp", ""),
-    "06-bundles-guide.html":        ("assets/characters/vlad.webp", ""),
+    "10-hot-community.html":        ("assets/characters/cashcat.webp", ""),
+    "04-tokenomics-and-fees.html":  ("assets/characters/cashcat.webp", " flip"),
+    "20-hoodfun.html":              ("assets/characters/hoppy.webp", " flip"),
+    "21-hoodfun-how.html":          ("assets/characters/doginhood.webp", " flip"),
+    "22-hoodfun-create.html":       ("assets/characters/rhpepe.webp", ""),
+    "23-hoodfun-trade.html":        ("assets/characters/vlad.webp", ""),
+    "05-bot-guide.html":            ("assets/characters/rhpepe.webp", " flip"),
+    "06-bundles-guide.html":        ("assets/characters/vlad.webp", " flip"),
     "07-selling-and-managing.html": ("assets/characters/cashcat.webp", " flip"),
     "08-how-it-works.html":         ("assets/characters/juggernaught.webp", ""),
 }
@@ -297,6 +307,119 @@ footer ul a:hover{color:#04080a;text-decoration:underline}
   .page-head{padding-right:0}
   .page-char{display:none}
 }
+/* ---------- rich doc components (authored as inline HTML in the markdown) ---------- */
+.content .lead-lg{font-size:18px;color:var(--text);font-weight:500;margin:.2em 0 1em}
+.badge{display:inline-flex;align-items:center;gap:5px;font-family:var(--mono);font-weight:700;font-size:11px;
+  letter-spacing:.05em;padding:3px 9px;border-radius:999px;vertical-align:middle;line-height:1.4}
+.badge.live{background:rgba(75,224,138,.16);color:#4be08a}
+.badge.new{background:rgba(62,230,255,.16);color:var(--cyan)}
+.badge.dex{background:linear-gradient(90deg,#ffd23e,var(--lime));color:#04080a}
+.badge.comm{background:rgba(201,243,29,.16);color:var(--lime)}
+.badge.eth{background:rgba(120,140,255,.16);color:#a9b6ff}
+
+/* stat chips */
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:1.4em 0}
+.statgrid .st{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.statgrid .st b{display:block;font-family:var(--disp);font-weight:400;font-size:26px;color:var(--lime);line-height:1;letter-spacing:.02em}
+.statgrid .st span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-top:8px}
+.statgrid .st.cy b{color:var(--cyan)} .statgrid .st.gd b{color:#ffd23e}
+
+/* callouts */
+.callout{display:flex;gap:13px;margin:1.4em 0;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:rgba(201,243,29,.05)}
+.callout .ic{font-size:20px;line-height:1.3;flex:none}
+.callout .bd{min-width:0}.callout .bd b{color:#fff}
+.callout.win{border-color:rgba(75,224,138,.4);background:rgba(75,224,138,.07)}
+.callout.info{border-color:var(--line2);background:rgba(62,230,255,.06)}
+.callout.warn{border-color:rgba(255,210,62,.4);background:rgba(255,210,62,.07)}
+
+/* fee-flow diagram (animated split → creator + $HOT holders) */
+.fee-flow{margin:1.8em 0;padding:26px 22px;border:1px solid var(--line);border-radius:18px;
+  background:linear-gradient(180deg,rgba(12,22,26,.7),rgba(8,14,16,.7));overflow:hidden;position:relative}
+.fee-flow .ff-top{text-align:center;margin-bottom:22px}
+.fee-flow .ff-top .chip{font-family:var(--mono);font-weight:700;font-size:13px;color:#04080a;background:var(--lime);
+  padding:8px 18px;border-radius:999px;display:inline-block;box-shadow:0 0 24px rgba(201,243,29,.4)}
+.fee-flow .ff-split{display:grid;grid-template-columns:1fr 1fr;gap:16px;position:relative}
+.fee-flow .ff-split::before{content:'';position:absolute;top:-22px;left:50%;width:2px;height:22px;background:var(--lime);transform:translateX(-50%)}
+.fee-flow .leg{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;position:relative}
+.fee-flow .leg .pc{font-family:var(--disp);font-size:34px;color:var(--lime);line-height:1}
+.fee-flow .leg.hot .pc{color:#ffd23e}
+.fee-flow .leg .who{font-weight:800;color:#fff;font-size:16px;margin:6px 0 2px}
+.fee-flow .leg .sub{font-family:var(--mono);font-size:11px;color:var(--dim)}
+.fee-flow .leg .eth{position:absolute;top:8px;right:10px;font-size:15px;opacity:.6;animation:ethDrop 2.2s ease-in-out infinite}
+.fee-flow .leg.hot .eth{animation-delay:1.1s}
+@keyframes ethDrop{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(5px);opacity:.85}}
+@media(max-width:560px){.fee-flow .ff-split{grid-template-columns:1fr}.fee-flow .ff-split::before{display:none}}
+
+/* product compare cards */
+.prodcards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:1.6em 0}
+.prodcards .pc{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;transition:.2s}
+.prodcards .pc:hover{border-color:var(--lime);box-shadow:0 0 26px rgba(201,243,29,.12)}
+.prodcards .pc h4{font-family:var(--sans);font-weight:800;font-size:17px;color:#fff;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.prodcards .pc .tag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+.prodcards .pc ul{list-style:none;margin:0;padding:0}
+.prodcards .pc li{font-size:14px;color:var(--dim);padding:5px 0 5px 22px;position:relative}
+.prodcards .pc li::before{content:'▸';position:absolute;left:2px;color:var(--lime-dim)}
+@media(max-width:560px){.prodcards{grid-template-columns:1fr}}
+
+/* numbered step / lifecycle flow */
+.stepflow{display:grid;gap:12px;margin:1.6em 0}
+.stepflow .sf{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--panel);
+  border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stepflow .sf .n{width:34px;height:34px;border-radius:10px;background:rgba(201,243,29,.12);color:var(--lime);
+  font-family:var(--disp);font-size:19px;display:grid;place-items:center}
+.stepflow .sf h4{font-size:16px;color:#fff;font-weight:800;margin-bottom:2px}
+.stepflow .sf p{font-size:14px;color:var(--dim);margin:0}
+.lifeflow{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch;margin:1.6em 0}
+.lifeflow .lf{flex:1;min-width:130px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;position:relative}
+.lifeflow .lf .ico{font-size:26px}
+.lifeflow .lf b{display:block;color:#fff;font-size:14.5px;margin:6px 0 2px}
+.lifeflow .lf span{font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+.lifeflow .lf:not(:last-child)::after{content:'→';position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--lime-dim);font-weight:800;z-index:1}
+@media(max-width:640px){.lifeflow{flex-direction:column}.lifeflow .lf:not(:last-child)::after{content:'↓';right:50%;top:auto;bottom:-15px;transform:translateX(50%)}}
+
+/* $HOT allocation bar (two-segment) */
+.allocbar{margin:1.5em 0}
+.allocbar .ab{display:flex;height:34px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.allocbar .ab .seg{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:800;
+  font-size:12px;color:#04080a;position:relative;overflow:hidden}
+.allocbar .ab .seg.lp{background:linear-gradient(90deg,var(--lime),var(--lime-dim));flex:0 0 85%}
+.allocbar .ab .seg.pt{background:linear-gradient(90deg,#ffd23e,#e0a800);flex:0 0 15%;color:#2a1e00}
+.allocbar .ab .seg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);
+  background-size:200% 100%;animation:bondShine 3s linear infinite}
+.allocbar .lg{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+.allocbar .lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.allocbar .lg .l1{background:var(--lime)}.allocbar .lg .l2{background:#ffd23e}
+
+/* bonding curve → graduation bar */
+.bondbar{margin:1.5em 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.bondbar .bl{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--dim);margin-bottom:8px}
+.bondbar .bl b{color:var(--lime)}
+.bondbar .bt{height:12px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden}
+.bondbar .bt>i{display:block;height:100%;width:72%;border-radius:7px;background:linear-gradient(90deg,var(--lime),var(--cyan));position:relative}
+.bondbar .bt>i::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);
+  background-size:200% 100%;animation:bondShine 2.4s linear infinite}
+@keyframes bondShine{to{background-position:-200% 0}}
+
+/* coin loop embed + logo strip */
+.coinloop{width:118px;height:118px;border-radius:50%;overflow:hidden;float:right;margin:0 0 14px 20px;
+  box-shadow:0 0 34px rgba(201,243,29,.28);border:2px solid rgba(201,243,29,.4)}
+.coinloop video{width:100%;height:100%;object-fit:cover;display:block}
+.logostrip{display:flex;gap:10px;flex-wrap:wrap;margin:1.5em 0}
+.logostrip img{width:62px;height:62px;border-radius:13px;border:1px solid var(--line);object-fit:cover;
+  transition:.2s;background:var(--panel)}
+.logostrip img:hover{transform:translateY(-4px) scale(1.05);border-color:var(--lime);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+
+/* mock board card (for HoodFUN pages, 0 external assets) */
+.mockcard{width:210px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px;float:right;margin:0 0 16px 20px}
+.mockcard .mimg{aspect-ratio:1;border-radius:11px;overflow:hidden;position:relative;background:var(--panel2)}
+.mockcard .mimg img{width:100%;height:100%;object-fit:cover}
+.mockcard .mbadge{position:absolute;top:8px;left:8px}
+.mockcard .mb{padding:10px 6px 4px}
+.mockcard .mb .mn{font-weight:800;color:#fff}.mockcard .mb .mt{font-family:var(--mono);font-size:11px;color:var(--dim)}
+.mockcard .mb .mr{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;margin-top:7px;color:#fff}
+.mockcard .mb .mr .up{color:#4be08a}
+@media(max-width:600px){.coinloop,.mockcard{float:none;margin:16px auto}}
+
 @media (prefers-reduced-motion: reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
@@ -344,24 +467,25 @@ def prevnext(idx: int) -> str:
     parts.append('</div>')
     return '\n'.join(parts) if len(parts) > 2 else ''
 
-def page_header(html: str, h1: str, grp: str) -> str:
+def page_header(html: str, h1: str, grp: str, idx: int) -> str:
     """Chapter header: kicker + display H1 + character accent. Home gets the hero instead."""
     if html == "index.html":
         return f'''<header class="home-hero">
       <div class="kicker">Say Less · Launch More · Feed The Hood</div>
       <h1>HoodTech <span class="lime">Docs</span></h1>
-      <p class="lead">Launch a real token on Robinhood Chain from Telegram in about a minute. Everything the bot and the contracts do, explained in plain English.</p>
+      <p class="lead">Launch a real token on Robinhood Chain in under a minute — from the <b>Telegram bot</b> or the <b>HoodFUN</b> web launchpad. Liquidity locked forever, and <b>half of every trade fee flows back to $HOT holders in ETH.</b> A true community-owned launchpad, explained in plain English.</p>
       <div class="hero-cta">
         <a class="pill pill-lime" href="{BOT}" target="_blank" rel="noopener">Launch bot</a>
-        <a class="pill pill-ghost" href="05-bot-guide.html">Read the guide</a>
+        <a class="pill pill-ghost" href="20-hoodfun.html">Explore HoodFUN</a>
+        <a class="pill pill-ghost" href="10-hot-community.html">The $HOT fee share</a>
       </div>
       <div class="crew"><img src="assets/crew-banner.webp" width="3168" height="1344" loading="lazy" decoding="async" alt="The full Hood Tech crew on a neon night street"></div>
     </header>'''
-    nn = html[:2]
+    total = len(PAGES) - 1   # exclude the home page from the count
     char, cls = HERO.get(html, ("", ""))
     char_img = f'<img class="page-char{cls}" src="{char}" alt="" aria-hidden="true" loading="lazy" decoding="async">' if char else ''
     return f'''<header class="page-head">
-      <div class="kicker">{grp} · {nn}/08</div>
+      <div class="kicker">{grp} · {idx:02d} / {total}</div>
       <h1>{h1}</h1>
       {char_img}
     </header>'''
@@ -375,7 +499,7 @@ def footer_html() -> str:
   <div class="foot-inner">
     <div>
       <h4>Hood.Tech</h4>
-      <p>The docs for the Telegram launchpad on Robinhood Chain. Deploy, lock and earn without leaving the chat.</p>
+      <p>The docs for the Hood launchpad on Robinhood Chain — the Telegram bot and the HoodFUN web app. Deploy, lock, earn, and feed $HOT holders in ETH.</p>
     </div>
     <div>
       <h4>Chapters</h4>
@@ -479,7 +603,7 @@ def main():
         title = h1 if "HoodTech Docs" in h1 else f"{h1} · HoodTech Docs"
         desc = f"{h1}. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute."
         page = PAGE.format(title=title, desc=desc, base=BASE_URL,
-                           sidebar=sidebar(html), header=page_header(html, h1, grp),
+                           sidebar=sidebar(html), header=page_header(html, h1, grp, idx),
                            content=body, prevnext=prevnext(idx), footer=footer_html(),
                            site=SITE, bot=BOT, community=COMMUNITY)
         (OUT / html).write_text(page, encoding="utf-8")

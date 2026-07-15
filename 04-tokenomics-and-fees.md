@@ -48,16 +48,16 @@ On top of that, **same-block sandwich protection (anti-MEV)** is on by default: 
 
 ---
 
-## The fees — flat, fixed, and split down the middle
+## The fees — flat, fixed, and split with the community
 
-After the launch window, every buy and sell pays a flat **2% fee**. The contract collects it in tokens, automatically converts to ETH once a small threshold accrues (0.025% of supply), and splits it **exactly 50/50**:
+After the launch window, every buy and sell pays a flat **2% fee**. The contract collects it in tokens, automatically converts to ETH once a small threshold accrues (0.025% of supply), and splits it **exactly 50/50** — half to the creator, half to the community:
 
 | Slice | Who gets it | On every trade |
 |---|---|---|
 | **1%** | **You, the creator** | Forever. Paid in ETH. |
-| **1%** | HoodTech treasury | Keeps the lights on. |
+| **1%** | **$HOT holders** | The community share. Paid in ETH. |
 
-So on every $1,000 of volume your token does, $20 is fee — **$10 is yours**, $10 is ours. Your share shows up in the bot (see [claiming fees](07-selling-and-managing.md#claiming-your-creator-fees)).
+So on every $1,000 of volume your token does, $20 is fee — **$10 is yours**, and **$10 goes to $HOT holders in ETH**. There's no treasury skim on the trade fee: the other half is community money. Your creator share shows up in the bot (see [claiming fees](07-selling-and-managing.md#claiming-your-creator-fees)); the holder share is why people hold $HOT — [full story here](10-hot-community.md).
 
 Guardrails written into the code, not into a promise:
 
@@ -78,23 +78,53 @@ A couple of guardrails worth knowing:
 
 ---
 
-## All of it on one card
+## Two ways to launch, two token models
 
-| Thing | Value | Changeable? |
-|---|---|---|
-| Total supply | 10,000,000 | No — minted once, fixed |
-| Dev/team allocation | 0 | No — there isn't one |
-| Starting market cap | 1 ETH | No — same for all |
-| Launch tax | 20% → 2%, fading over ~30 min | Auto — can only ever go down |
-| Trade fee after that | 2% per swap, buys & sells | Hard-capped at 10% in code |
-| Creator's share of fees | Half of every fee ≈ 1% of volume, in ETH | No — 50/50 split |
-| HoodTech's share | The other half | No — 50/50 split |
-| Anti-MEV protection | Same-block sandwich blocking, on | Can be toggled off if it misfires |
-| Liquidity | Seeded at launch, locked | No — no withdrawal path |
-| Launch fee | 0.0005 ETH | Only by HoodTech, capped at 0.01 ETH |
+Everything above is the **Telegram-bot** model — a 10M-supply, fee-on-transfer token with the melting sniper tax. The newer **HoodFUN web launchpad** ([fun.hood.tech](https://fun.hood.tech)) uses a lighter, pump-style model built for one-tap browser launches. Same chain, same locked liquidity, and — importantly — the **same community fee split.**
 
-No hidden allocations, no secret mint, no rug lever. That's the deal for every token, every time.
+<div class="prodcards">
+  <div class="pc">
+    <h4>🤖 Telegram bot</h4>
+    <div class="tag">@HoodTechBot</div>
+    <ul>
+      <li>10,000,000 fixed supply</li>
+      <li>Sniper tax 20% → 2% over ~30 min</li>
+      <li>Flat 2% trade fee after</li>
+      <li>Split: 1% creator · 1% $HOT holders</li>
+    </ul>
+  </div>
+  <div class="pc">
+    <h4>🪶 HoodFUN (web)</h4>
+    <div class="tag">fun.hood.tech</div>
+    <ul>
+      <li>1,000,000,000 fixed supply</li>
+      <li>Zero transfer tax</li>
+      <li>1% LP fee on trades</li>
+      <li>Split: 0.5% creator · 0.5% $HOT holders</li>
+    </ul>
+  </div>
+</div>
+
+Both deploy a real token with a live, **liquidity-locked** pool, and both send **half of every trade fee to $HOT holders in ETH.** Pick the bot for the full sniper-shield launch flow with bundles; pick HoodFUN for a one-tap browser launch and a live trading board. Full HoodFUN details are in [What is HoodFUN](20-hoodfun.md).
 
 ---
 
-**Next:** [05 — The bot, step by step →](05-bot-guide.md)
+## All of it on one card
+
+| Thing | Bot model | HoodFUN model |
+|---|---|---|
+| Total supply | 10,000,000 | 1,000,000,000 |
+| Dev/team allocation | 0 | 0 |
+| Transfer tax | 20% → 2% over ~30 min, then locked at 2% | None (zero tax) |
+| Trade fee | 2% per swap | 1% LP fee per swap |
+| Creator's share | Half the fee (≈1% of volume), in ETH | Half the fee (≈0.5%), in ETH |
+| **$HOT holders' share** | **The other half, in ETH** | **The other half, in ETH** |
+| Liquidity | Seeded at launch, locked forever | Seeded at launch, locked forever |
+| Launch fee | 0.0005 ETH (capped 0.01) | 0.0005 ETH |
+| Anti-MEV | Same-block sandwich blocking | — |
+
+No hidden allocations, no secret mint, no rug lever, and no treasury skimming the trade fee. That's the deal on both, every token, every time.
+
+---
+
+**Next:** [What is HoodFUN →](20-hoodfun.md)

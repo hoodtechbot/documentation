@@ -1,8 +1,8 @@
 # 01 — What is HoodTech
 
-HoodTech is a token launcher that lives inside Telegram. You message a bot, answer two questions (name and symbol), and it deploys a real ERC-20 token with a live, tradeable pool on Robinhood Chain. The whole thing takes about a minute.
+HoodTech is a token launcher on Robinhood Chain with **two front doors**: a **Telegram bot** ([@HoodTechBot](https://t.me/HoodTechBot)) and the **HoodFUN web launchpad** ([fun.hood.tech](https://fun.hood.tech)). Either way you answer a couple of questions (name, symbol, image), tap launch, and it deploys a real token with a live, tradeable pool. The whole thing takes about a minute.
 
-There's no app to install, no seed phrase to scribble down before you can do anything, and no browser wallet to fight with. If you can send a Telegram message, you can launch a token.
+No app to install, no seed phrase to scribble down before you can do anything. Prefer chat? Use the bot. Prefer a browser with a live trading board and charts? Use HoodFUN. And here's the part that ties it together: on both, **half of every trade fee is paid to $HOT holders in ETH** — so the whole community earns from every launch. ([The $HOT fee share →](10-hot-community.md))
 
 ![The HoodTech start panel](screenshots/01-intro-start-panel.png)
 <!-- SCREENSHOT: filename screenshots/01-intro-start-panel.png — Open @HoodTechBot and send /start. Capture the full welcome panel: the "Welcome to HoodTech" header, the four bullet points (10M supply / liquidity locked / you earn half the 2% fee / launch fee 0.0005 ETH), and the main menu buttons underneath. This is the money shot for the whole doc. -->
@@ -17,7 +17,7 @@ Every token that comes out of HoodTech is built the same way, on purpose. No sur
 - **A sniper shield, then a flat 2% fee.** Trades in the first ~30 minutes pay a launch tax that starts at 20% and melts down to 2% — that's what makes block-zero sniper bots pointless. After that it's a flat 2% on buys and sells, locked.
 - **No rug levers.** No blacklist, no max wallet, no transfer delay, and the fee code physically can't block a sell — no honeypot, ever. The tax is hard-capped at 10% in the contract itself.
 - **Liquidity locked.** The supply goes into a Uniswap V2 pool that's seeded and locked at launch, and the token's code has no path to pull liquidity out. Nobody can rug it — not even us. (More on exactly how in [Supply, fees & the lock](04-tokenomics-and-fees.md).)
-- **You earn on every trade.** The 2% fee splits 50/50 — half of it, **1% of all trading volume**, is yours, forever, paid in ETH.
+- **Everyone earns on every trade.** The fee splits 50/50 — **half is the creator's**, forever, in ETH; **half goes to $HOT holders** in ETH. Launch a coin and you earn from it; hold $HOT and you earn from the whole board. That's the community model. ([more →](10-hot-community.md))
 
 The launch itself costs **0.0005 ETH** plus gas. Robinhood Chain gas is cheap, so a full launch is a few cents.
 

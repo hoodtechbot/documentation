@@ -25,7 +25,7 @@
     <b>Hood<em>.</em>Tech</b> <small>Docs</small>
   </a>
   <div class="spacer"></div>
-  <a class="top desk" href="https://hood.tech/#top">← hood.tech</a>
+  <a class="top desk" href="../#top">← hood.tech</a>
   <a class="pill pill-ghost desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
   <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
 </div>
@@ -36,8 +36,15 @@
 <a href="01-introduction.html">What is HoodTech</a>
 <a href="02-robinhood-chain.html">Robinhood Chain</a>
 <a href="03-why-hoodtech.html">Why launch here</a>
+<div class="grp">$HOT & fees</div>
+<a href="10-hot-community.html">$HOT & the fee share</a>
 <a href="04-tokenomics-and-fees.html" class="active">Supply, fees & lock</a>
-<div class="grp">Using the bot</div>
+<div class="grp">HoodFUN (web)</div>
+<a href="20-hoodfun.html">What is HoodFUN</a>
+<a href="21-hoodfun-how.html">How the launchpad works</a>
+<a href="22-hoodfun-create.html">Create a coin</a>
+<a href="23-hoodfun-trade.html">Trade on the board</a>
+<div class="grp">Telegram bot</div>
 <a href="05-bot-guide.html">The bot, step by step</a>
 <a href="06-bundles-guide.html">Bundles</a>
 <a href="07-selling-and-managing.html">Selling & managing</a>
@@ -46,9 +53,9 @@
 </nav>
   <main class="main">
     <header class="page-head">
-      <div class="kicker">Start here · 04/08</div>
+      <div class="kicker">$HOT & fees · 05 / 13</div>
       <h1>Supply, fees &amp; the lock</h1>
-      <img class="page-char" src="assets/characters/cashcat.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+      <img class="page-char flip" src="assets/characters/cashcat.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
     </header>
     <article class="content">
       <p>Every HoodTech token is built from the same blueprint — the same contract, deployed fresh for every launch. Nothing here is adjustable per-launch behind your back, and nothing is hidden. This page lays out exactly what happens to the supply, exactly how the launch tax and fees work, and exactly why the liquidity can't be pulled.</p>
@@ -83,8 +90,8 @@
 <p>This is what makes block-zero sniping pointless: a bot that buys in the first seconds pays a fee that eats the whole trick, while a human who shows up a few minutes later pays a few percent and falling. The decay is written into the contract — and the one function that can end the schedule early <strong>always snaps the tax down to the final 2%</strong>. It can never be used to freeze a high tax on you.</p>
 <p>On top of that, <strong>same-block sandwich protection (anti-MEV)</strong> is on by default: the same wallet can't buy and sell in the same block, which is exactly the move sandwich bots need.</p>
 <hr />
-<h2 id="the-fees-flat-fixed-and-split-down-the-middle">The fees — flat, fixed, and split down the middle</h2>
-<p>After the launch window, every buy and sell pays a flat <strong>2% fee</strong>. The contract collects it in tokens, automatically converts to ETH once a small threshold accrues (0.025% of supply), and splits it <strong>exactly 50/50</strong>:</p>
+<h2 id="the-fees-flat-fixed-and-split-with-the-community">The fees — flat, fixed, and split with the community</h2>
+<p>After the launch window, every buy and sell pays a flat <strong>2% fee</strong>. The contract collects it in tokens, automatically converts to ETH once a small threshold accrues (0.025% of supply), and splits it <strong>exactly 50/50</strong> — half to the creator, half to the community:</p>
 <table>
 <thead>
 <tr>
@@ -101,12 +108,12 @@
 </tr>
 <tr>
 <td><strong>1%</strong></td>
-<td>HoodTech treasury</td>
-<td>Keeps the lights on.</td>
+<td><strong>$HOT holders</strong></td>
+<td>The community share. Paid in ETH.</td>
 </tr>
 </tbody>
 </table>
-<p>So on every $1,000 of volume your token does, $20 is fee — <strong>$10 is yours</strong>, $10 is ours. Your share shows up in the bot (see <a href="07-selling-and-managing.html#claiming-your-creator-fees">claiming fees</a>).</p>
+<p>So on every $1,000 of volume your token does, $20 is fee — <strong>$10 is yours</strong>, and <strong>$10 goes to $HOT holders in ETH</strong>. There's no treasury skim on the trade fee: the other half is community money. Your creator share shows up in the bot (see <a href="07-selling-and-managing.html#claiming-your-creator-fees">claiming fees</a>); the holder share is why people hold $HOT — <a href="10-hot-community.html">full story here</a>.</p>
 <p>Guardrails written into the code, not into a promise:</p>
 <ul>
 <li><strong>No honeypot, ever.</strong> The fee conversion is wrapped so it can <em>never</em> revert a sell. If the swap route hiccups, your sell still goes through and the fees just retry later.</li>
@@ -122,74 +129,96 @@
 <li>Any ETH you send <strong>above</strong> the launch fee during a launch isn't lost — it's used for your optional <strong>dev buy</strong> (your own first buy of the token, done in the same transaction). See <a href="05-bot-guide.html#dev-buy--your-own-first-buy">the dev buy</a>.</li>
 </ul>
 <hr />
+<h2 id="two-ways-to-launch-two-token-models">Two ways to launch, two token models</h2>
+<p>Everything above is the <strong>Telegram-bot</strong> model — a 10M-supply, fee-on-transfer token with the melting sniper tax. The newer <strong>HoodFUN web launchpad</strong> (<a href="https://fun.hood.tech">fun.hood.tech</a>) uses a lighter, pump-style model built for one-tap browser launches. Same chain, same locked liquidity, and — importantly — the <strong>same community fee split.</strong></p>
+<div class="prodcards">
+  <div class="pc">
+    <h4>🤖 Telegram bot</h4>
+    <div class="tag">@HoodTechBot</div>
+    <ul>
+      <li>10,000,000 fixed supply</li>
+      <li>Sniper tax 20% → 2% over ~30 min</li>
+      <li>Flat 2% trade fee after</li>
+      <li>Split: 1% creator · 1% $HOT holders</li>
+    </ul>
+  </div>
+  <div class="pc">
+    <h4>🪶 HoodFUN (web)</h4>
+    <div class="tag">fun.hood.tech</div>
+    <ul>
+      <li>1,000,000,000 fixed supply</li>
+      <li>Zero transfer tax</li>
+      <li>1% LP fee on trades</li>
+      <li>Split: 0.5% creator · 0.5% $HOT holders</li>
+    </ul>
+  </div>
+</div>
+
+<p>Both deploy a real token with a live, <strong>liquidity-locked</strong> pool, and both send <strong>half of every trade fee to $HOT holders in ETH.</strong> Pick the bot for the full sniper-shield launch flow with bundles; pick HoodFUN for a one-tap browser launch and a live trading board. Full HoodFUN details are in <a href="20-hoodfun.html">What is HoodFUN</a>.</p>
+<hr />
 <h2 id="all-of-it-on-one-card">All of it on one card</h2>
 <table>
 <thead>
 <tr>
 <th>Thing</th>
-<th>Value</th>
-<th>Changeable?</th>
+<th>Bot model</th>
+<th>HoodFUN model</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Total supply</td>
 <td>10,000,000</td>
-<td>No — minted once, fixed</td>
+<td>1,000,000,000</td>
 </tr>
 <tr>
 <td>Dev/team allocation</td>
 <td>0</td>
-<td>No — there isn't one</td>
+<td>0</td>
 </tr>
 <tr>
-<td>Starting market cap</td>
-<td>1 ETH</td>
-<td>No — same for all</td>
+<td>Transfer tax</td>
+<td>20% → 2% over ~30 min, then locked at 2%</td>
+<td>None (zero tax)</td>
 </tr>
 <tr>
-<td>Launch tax</td>
-<td>20% → 2%, fading over ~30 min</td>
-<td>Auto — can only ever go down</td>
+<td>Trade fee</td>
+<td>2% per swap</td>
+<td>1% LP fee per swap</td>
 </tr>
 <tr>
-<td>Trade fee after that</td>
-<td>2% per swap, buys &amp; sells</td>
-<td>Hard-capped at 10% in code</td>
+<td>Creator's share</td>
+<td>Half the fee (≈1% of volume), in ETH</td>
+<td>Half the fee (≈0.5%), in ETH</td>
 </tr>
 <tr>
-<td>Creator's share of fees</td>
-<td>Half of every fee ≈ 1% of volume, in ETH</td>
-<td>No — 50/50 split</td>
-</tr>
-<tr>
-<td>HoodTech's share</td>
-<td>The other half</td>
-<td>No — 50/50 split</td>
-</tr>
-<tr>
-<td>Anti-MEV protection</td>
-<td>Same-block sandwich blocking, on</td>
-<td>Can be toggled off if it misfires</td>
+<td><strong>$HOT holders' share</strong></td>
+<td><strong>The other half, in ETH</strong></td>
+<td><strong>The other half, in ETH</strong></td>
 </tr>
 <tr>
 <td>Liquidity</td>
-<td>Seeded at launch, locked</td>
-<td>No — no withdrawal path</td>
+<td>Seeded at launch, locked forever</td>
+<td>Seeded at launch, locked forever</td>
 </tr>
 <tr>
 <td>Launch fee</td>
+<td>0.0005 ETH (capped 0.01)</td>
 <td>0.0005 ETH</td>
-<td>Only by HoodTech, capped at 0.01 ETH</td>
+</tr>
+<tr>
+<td>Anti-MEV</td>
+<td>Same-block sandwich blocking</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
-<p>No hidden allocations, no secret mint, no rug lever. That's the deal for every token, every time.</p>
+<p>No hidden allocations, no secret mint, no rug lever, and no treasury skimming the trade fee. That's the deal on both, every token, every time.</p>
 <hr />
     </article>
     <div class="pn">
-<a class="prev" href="03-why-hoodtech.html"><div class="dir">← Previous</div><div class="lbl">Why launch here</div></a>
-<a class="next" href="05-bot-guide.html"><div class="dir">Next →</div><div class="lbl">The bot, step by step</div></a>
+<a class="prev" href="10-hot-community.html"><div class="dir">← Previous</div><div class="lbl">$HOT & the fee share</div></a>
+<a class="next" href="20-hoodfun.html"><div class="dir">Next →</div><div class="lbl">What is HoodFUN</div></a>
 </div>
   </main>
 </div>
@@ -197,7 +226,7 @@
   <div class="foot-inner">
     <div>
       <h4>Hood.Tech</h4>
-      <p>The docs for the Telegram launchpad on Robinhood Chain. Deploy, lock and earn without leaving the chat.</p>
+      <p>The docs for the Hood launchpad on Robinhood Chain — the Telegram bot and the HoodFUN web app. Deploy, lock, earn, and feed $HOT holders in ETH.</p>
     </div>
     <div>
       <h4>Chapters</h4>
@@ -206,7 +235,12 @@
         <li><a href="01-introduction.html">What is HoodTech</a></li>
         <li><a href="02-robinhood-chain.html">Robinhood Chain</a></li>
         <li><a href="03-why-hoodtech.html">Why launch here</a></li>
+        <li><a href="10-hot-community.html">$HOT & the fee share</a></li>
         <li><a href="04-tokenomics-and-fees.html">Supply, fees & lock</a></li>
+        <li><a href="20-hoodfun.html">What is HoodFUN</a></li>
+        <li><a href="21-hoodfun-how.html">How the launchpad works</a></li>
+        <li><a href="22-hoodfun-create.html">Create a coin</a></li>
+        <li><a href="23-hoodfun-trade.html">Trade on the board</a></li>
         <li><a href="05-bot-guide.html">The bot, step by step</a></li>
         <li><a href="06-bundles-guide.html">Bundles</a></li>
         <li><a href="07-selling-and-managing.html">Selling & managing</a></li>
@@ -218,7 +252,7 @@
       <ul>
         <li><a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Telegram Bot ↗</a></li>
         <li><a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram Community ↗</a></li>
-        <li><a href="https://hood.tech/">Hood.Tech</a></li>
+        <li><a href="../">Hood.Tech</a></li>
         <li><a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">X / Twitter ↗</a></li>
       </ul>
     </div>

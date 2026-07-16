@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trade on the board · HoodTech Docs</title>
+<meta name="description" content="Trade on the board. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta name="theme-color" content="#04080a">
+<meta property="og:title" content="Trade on the board · HoodTech Docs">
+<meta property="og:description" content="Trade on the board. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta property="og:site_name" content="HoodTech Docs">
+<meta property="og:image" content="https://hood.tech/underthehood/assets/crew-banner.webp">
+<link rel="icon" type="image/png" href="assets/logo-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="nav">
+  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <a class="brand" href="index.html">
+    <img src="assets/logo-emblem.webp" alt="">
+    <b>Hood<em>.</em>Tech</b> <small>Docs</small>
+  </a>
+  <div class="spacer"></div>
+  <a class="top desk" href="../#top">← hood.tech</a>
+  <a class="pill pill-ghost desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+</div>
+<div class="wrap">
+  <nav class="sidebar" id="sb">
+<div class="grp">Start here</div>
+<a href="index.html">Overview</a>
+<a href="01-introduction.html">What is HoodTech</a>
+<a href="02-robinhood-chain.html">Robinhood Chain</a>
+<a href="03-why-hoodtech.html">Why launch here</a>
+<div class="grp">$HOT & fees</div>
+<a href="10-hot-community.html">$HOT & the fee share</a>
+<a href="04-tokenomics-and-fees.html">Supply, fees & lock</a>
+<div class="grp">HoodFUN (web)</div>
+<a href="20-hoodfun.html">What is HoodFUN</a>
+<a href="21-hoodfun-how.html">How the launchpad works</a>
+<a href="22-hoodfun-create.html">Create a coin</a>
+<a href="23-hoodfun-trade.html" class="active">Trade on the board</a>
+<div class="grp">Telegram bot</div>
+<a href="05-bot-guide.html">The bot, step by step</a>
+<a href="06-bundles-guide.html">Bundles</a>
+<a href="07-selling-and-managing.html">Selling & managing</a>
+<div class="grp">Under the hood</div>
+<a href="08-how-it-works.html">How the engine works</a>
+</nav>
+  <main class="main">
+    <header class="page-head">
+      <div class="kicker">HoodFUN (web) · 09 / 13</div>
+      <h1>Trade on the board</h1>
+      <img class="page-char" src="assets/characters/vlad.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </header>
+    <article class="content">
+      <p>Tap any coin on the board and you land in its <strong>terminal</strong> — a full trading view with a chart, a buy/sell box, live trades and holders. Everything you need to ape in (or out) without leaving the page.</p>
+<hr />
+<h2 id="the-coin-terminal">The coin terminal</h2>
+<div class="mockcard">
+  <div class="mimg"><img src="assets/logos/rocket.webp" alt=""><span class="mbadge badge live">● LIVE</span></div>
+  <div class="mb"><div class="mn">Rocket</div><div class="mt">$ROCKET · +154%</div><div class="mr"><span>$127.7K MC</span><span class="up">Buy ▲</span></div></div>
+</div>
+
+<p>The header gives you the coin at a glance — big logo, name, ticker, a <strong>LIVE / ◈ DEX</strong> badge, age, the <strong>live price</strong> and 24h change, a <strong>bonding → graduation</strong> bar, its <strong>social links</strong> (X / Telegram / website), and <strong>★ watchlist</strong> + <strong>share</strong> buttons. Below that:</p>
+<ul>
+<li><strong>Price chart</strong> — a live candle/area chart with 1m / 5m / 15m / 1h timeframes and an MC ⇄ Price toggle.</li>
+<li><strong>Buy / Sell box</strong> — enter an amount in ETH (or a % of your balance), see what you'll receive, set max slippage, and fire. One tap.</li>
+<li><strong>Live trades</strong> — every buy and sell as it happens, with wallet, size, price and time.</li>
+<li><strong>Top holders</strong> — the biggest wallets, their share, and the LP / burn tags.</li>
+<li><strong>Info</strong> — contract, pool, supply, tax, LP lock and the socials, all in one place.</li>
+</ul>
+<hr />
+<h2 id="buying-and-selling">Buying and selling</h2>
+<div class="stepflow">
+  <div class="sf"><div class="n">1</div><div><h4>Pick Buy or Sell</h4><p>Toggle at the top of the trade box.</p></div></div>
+  <div class="sf"><div class="n">2</div><div><h4>Enter an amount</h4><p>Type it, or tap a quick chip (0.01 / 0.05 / 0.1 / 0.5 Ξ, or 25–100% when selling). “You receive ≈” updates live.</p></div></div>
+  <div class="sf"><div class="n">3</div><div><h4>Set slippage &amp; go</h4><p>Default max slippage is generous for fresh coins; tighten it if you like. Tap <b>Buy</b> / <b>Sell</b> and approve.</p></div></div>
+</div>
+
+<p>Every trade pays the <strong>1% LP fee</strong> — half to the coin's creator, half to <strong>$HOT holders</strong>, in ETH. Trading the board literally pays the community. (<a href="10-hot-community.html">the fee share →</a>)</p>
+<div class="callout info"><div class="ic">👀</div><div class="bd"><b>Some board coins are demo previews.</b> HoodFUN is a fresh launchpad — while the chain fills up, some cards are demo placeholders so you can see the full experience. Real, on-chain coins trade for real; demo coins show a “preview — trading opens at launch” note on Buy/Sell.</div></div>
+
+<hr />
+<h2 id="web-bundles">Web bundles</h2>
+<p>HoodFUN carries the bot's multi-wallet <strong>Bundle</strong> system into the browser — the same idea as <a href="06-bundles-guide.html">bot bundles</a>, run client-side:</p>
+<ul>
+<li><strong>Generate</strong> a group of throwaway wallets (kept in your browser only).</li>
+<li><strong>Fund</strong> them from a funder key or your connected wallet.</li>
+<li><strong>Bundle-buy</strong> a token from all of them at once — great paired with <em>bundle-buy on launch</em> when you <a href="22-hoodfun-create.html">create a coin</a>.</li>
+<li><strong>Sell all</strong> and <strong>sweep</strong> ETH back to your main wallet when you're done.</li>
+</ul>
+<div class="callout warn"><div class="ic">⚠️</div><div class="bd"><b>Throwaway wallets only.</b> Bundle keys live in <em>this browser</em>. Use fresh wallets, never your main, and export your keys if they still hold funds before clearing them.</div></div>
+
+<hr />
+<h2 id="keep-tabs-on-your-bags">Keep tabs on your bags</h2>
+<p>Star coins to your <strong>★ Watchlist</strong> for one-tap access, use <strong>Share</strong> to send a direct link to any coin, and check a coin's <strong>holders</strong> and <strong>bonding/graduation</strong> progress before you ape. The board is built to be lived in — refresh-free, always moving.</p>
+<hr />
+    </article>
+    <div class="pn">
+<a class="prev" href="22-hoodfun-create.html"><div class="dir">← Previous</div><div class="lbl">Create a coin</div></a>
+<a class="next" href="05-bot-guide.html"><div class="dir">Next →</div><div class="lbl">The bot, step by step</div></a>
+</div>
+  </main>
+</div>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>Hood.Tech</h4>
+      <p>The docs for the Hood launchpad on Robinhood Chain — the Telegram bot and the HoodFUN web app. Deploy, lock, earn, and feed $HOT holders in ETH.</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="01-introduction.html">What is HoodTech</a></li>
+        <li><a href="02-robinhood-chain.html">Robinhood Chain</a></li>
+        <li><a href="03-why-hoodtech.html">Why launch here</a></li>
+        <li><a href="10-hot-community.html">$HOT & the fee share</a></li>
+        <li><a href="04-tokenomics-and-fees.html">Supply, fees & lock</a></li>
+        <li><a href="20-hoodfun.html">What is HoodFUN</a></li>
+        <li><a href="21-hoodfun-how.html">How the launchpad works</a></li>
+        <li><a href="22-hoodfun-create.html">Create a coin</a></li>
+        <li><a href="23-hoodfun-trade.html">Trade on the board</a></li>
+        <li><a href="05-bot-guide.html">The bot, step by step</a></li>
+        <li><a href="06-bundles-guide.html">Bundles</a></li>
+        <li><a href="07-selling-and-managing.html">Selling & managing</a></li>
+        <li><a href="08-how-it-works.html">How the engine works</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Telegram Bot ↗</a></li>
+        <li><a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram Community ↗</a></li>
+        <li><a href="../">Hood.Tech</a></li>
+        <li><a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">X / Twitter ↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 Hood Tech · All liquidity locked, all love kept</span>
+    <span>Not financial advice. Tokens launched via Hood Tech are community assets.</span>
+  </div>
+  <div class="foot-word" aria-hidden="true">Hood.Tech</div>
+</footer>
+</body>
+</html>

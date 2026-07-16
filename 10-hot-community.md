@@ -95,7 +95,9 @@ $HOT has a **fixed 10,000,000 supply** — minted once, no inflation. The split 
 
 ## Getting $HOT
 
-<div class="callout info"><div class="ic">⏳</div><div class="bd"><b>$HOT presale runs Jul 17, 16:00 UTC → Jul 18, 18:00 UTC on PinkSale.</b> The presale mints the community token that earns this fee share. <a href="https://www.pinksale.finance/launchpad/robinhood/0x095357BcfA894556E1D2d4aC8f2330B2079d8b39" target="_blank" rel="noopener">View the presale on PinkSale ↗</a> — and watch <a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot on X</a> and the <a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram community</a> for the go-live.</div></div>
+<div class="pscard"><img src="assets/anim/pinksale-hero-still.webp" alt="The HoodTech hero arm-in-arm with the PinkSale mascot" loading="lazy"><video src="assets/anim/pinksale-hero-loop.mp4" poster="assets/anim/pinksale-hero-still.webp" autoplay muted loop playsinline aria-hidden="true"></video></div>
+
+<div class="callout pink"><div class="ic">⏳</div><div class="bd"><b>$HOT presale runs Jul 17, 16:00 UTC → Jul 18, 18:00 UTC on PinkSale.</b> The presale mints the community token that earns this fee share. <a href="https://www.pinksale.finance/launchpad/robinhood/0x095357BcfA894556E1D2d4aC8f2330B2079d8b39" target="_blank" rel="noopener"><img class="ps-mark" src="assets/logos/pinksale.webp" alt="" width="14" height="14">View the presale on PinkSale ↗</a> — and watch <a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot on X</a> and the <a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram community</a> for the go-live.</div></div>
 
 Once $HOT is live, holding it is the whole action — the fee share reaches holders in ETH from all platform activity. Nothing to stake, nothing to lock: hold $HOT, earn from the hood.
 

@@ -409,6 +409,14 @@ footer ul a:hover{color:#04080a;text-decoration:underline}
   transition:.2s;background:var(--panel)}
 .logostrip img:hover{transform:translateY(-4px) scale(1.05);border-color:var(--lime);box-shadow:0 8px 20px rgba(0,0,0,.4)}
 
+/* PinkSale presale co-brand banner ($HOT page) — mirrors the site popup treatment */
+.pscard{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;margin:1.4em 0;
+  border:1px solid rgba(249,81,146,.35);box-shadow:0 0 34px rgba(249,81,146,.16),0 0 60px rgba(201,243,29,.10)}
+.pscard img,.pscard video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ps-mark{width:14px;height:14px;vertical-align:-2px;margin-right:4px;display:inline-block;
+  filter:drop-shadow(0 0 4px rgba(249,81,146,.6))}
+.callout.pink{border-color:rgba(249,81,146,.4);background:rgba(249,81,146,.06)}
+
 /* mock board card (for HoodFUN pages, 0 external assets) */
 .mockcard{width:210px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px;float:right;margin:0 0 16px 20px}
 .mockcard .mimg{aspect-ratio:1;border-radius:11px;overflow:hidden;position:relative;background:var(--panel2)}
@@ -423,6 +431,7 @@ footer ul a:hover{color:#04080a;text-decoration:underline}
 @media (prefers-reduced-motion: reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
+  .pscard video{display:none}  /* poster still underneath takes over */
 }
 """
 

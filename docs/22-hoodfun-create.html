@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create a coin on HoodFUN · HoodTech Docs</title>
+<meta name="description" content="Create a coin on HoodFUN. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta name="theme-color" content="#04080a">
+<meta property="og:title" content="Create a coin on HoodFUN · HoodTech Docs">
+<meta property="og:description" content="Create a coin on HoodFUN. HoodTech — launch a token on Robinhood Chain from Telegram in about a minute.">
+<meta property="og:site_name" content="HoodTech Docs">
+<meta property="og:image" content="https://hood.tech/underthehood/assets/crew-banner.webp">
+<link rel="icon" type="image/png" href="assets/logo-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Baloo+2:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="nav">
+  <button class="menu-btn" aria-label="Menu" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+  <a class="brand" href="index.html">
+    <img src="assets/logo-emblem.webp" alt="">
+    <b>Hood<em>.</em>Tech</b> <small>Docs</small>
+  </a>
+  <div class="spacer"></div>
+  <a class="top desk" href="../#top">← hood.tech</a>
+  <a class="pill pill-ghost desk" href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Community</a>
+  <a class="pill pill-lime" href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Launch bot</a>
+</div>
+<div class="wrap">
+  <nav class="sidebar" id="sb">
+<div class="grp">Start here</div>
+<a href="index.html">Overview</a>
+<a href="01-introduction.html">What is HoodTech</a>
+<a href="02-robinhood-chain.html">Robinhood Chain</a>
+<a href="03-why-hoodtech.html">Why launch here</a>
+<div class="grp">$HOT & fees</div>
+<a href="10-hot-community.html">$HOT & the fee share</a>
+<a href="04-tokenomics-and-fees.html">Supply, fees & lock</a>
+<div class="grp">HoodFUN (web)</div>
+<a href="20-hoodfun.html">What is HoodFUN</a>
+<a href="21-hoodfun-how.html">How the launchpad works</a>
+<a href="22-hoodfun-create.html" class="active">Create a coin</a>
+<a href="23-hoodfun-trade.html">Trade on the board</a>
+<div class="grp">Telegram bot</div>
+<a href="05-bot-guide.html">The bot, step by step</a>
+<a href="06-bundles-guide.html">Bundles</a>
+<a href="07-selling-and-managing.html">Selling & managing</a>
+<div class="grp">Under the hood</div>
+<a href="08-how-it-works.html">How the engine works</a>
+</nav>
+  <main class="main">
+    <header class="page-head">
+      <div class="kicker">HoodFUN (web) · 08 / 13</div>
+      <h1>Create a coin on HoodFUN</h1>
+      <img class="page-char" src="assets/characters/rhpepe.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+    </header>
+    <article class="content">
+      <p>Launching on HoodFUN is genuinely one tap once you're set up. Here's the whole flow, start to finish.</p>
+<hr />
+<h2 id="before-you-start">Before you start</h2>
+<p>You need a wallet with a little ETH on <strong>Robinhood Chain</strong> (gas is a few cents, plus the flat <strong>0.0005 Ξ</strong> launch fee). HoodFUN uses your browser wallet — hit <strong>Connect Wallet</strong> in the top bar and approve the Robinhood Chain network if prompted.</p>
+<div class="callout info"><div class="ic">🔌</div><div class="bd"><b>New to Robinhood Chain?</b> HoodFUN offers to add the network for you on first connect — one approval and you're on-chain. See <a href="02-robinhood-chain.html">Robinhood Chain</a> for the details.</div></div>
+
+<hr />
+<h2 id="the-launch-flow">The launch flow</h2>
+<div class="stepflow">
+  <div class="sf"><div class="n">1</div><div><h4>Tap “+ Create Coin”</h4><p>From the hero or the nav. The create panel slides open.</p></div></div>
+  <div class="sf"><div class="n">2</div><div><h4>Add an image</h4><p>Drag &amp; drop or browse — PNG / JPG / GIF, square works best. This becomes your coin's face on the board.</p></div></div>
+  <div class="sf"><div class="n">3</div><div><h4>Name &amp; ticker</h4><p>A coin name (e.g. “Hood Cat”) and a short symbol (e.g. “HCAT”). Add a one-line description if you like.</p></div></div>
+  <div class="sf"><div class="n">4</div><div><h4>(Optional) Bundle-buy on launch</h4><p>Tick <b>⛓ Bundle-buy on launch</b> to have your own wallet group snap up the first buys in the same motion. Set it up in the <a href="23-hoodfun-trade.html">Bundle panel</a> first.</p></div></div>
+  <div class="sf"><div class="n">5</div><div><h4>Tap “Launch coin”</h4><p>Approve the transaction (the 0.0005 Ξ fee + gas). Your token deploys, the pool is seeded and locked, and trading opens — all in one motion.</p></div></div>
+</div>
+
+<hr />
+<h2 id="what-you-get-back">What you get back</h2>
+<p>The moment it lands, HoodFUN drops you into your coin's <strong>terminal</strong> — a live chart, a buy/sell box, trades and holders — and the coin appears on the board with a <span class="badge new">NEW</span> badge. You'll have:</p>
+<ul>
+<li>The <strong>contract address</strong> (CA) and <strong>pool address</strong>, copyable.</li>
+<li>A live <strong>price chart</strong> and market cap.</li>
+<li>A <strong>share link</strong> to send people straight to your coin.</li>
+<li>An <strong>Explorer</strong> link to verify everything on-chain.</li>
+</ul>
+<div class="callout win"><div class="ic">🪶</div><div class="bd"><b>You're now a fee earner.</b> From the first trade, you collect half of your coin's 1% fee in ETH — forever. The other half feeds every $HOT holder. Launch more, feed the hood.</div></div>
+
+<hr />
+<h2 id="the-cost-in-full">The cost, in full</h2>
+<div class="statgrid">
+  <div class="st"><b>0.0005 Ξ</b><span>Launch fee</span></div>
+  <div class="st cy"><b>~cents</b><span>Robinhood gas</span></div>
+  <div class="st gd"><b>0</b><span>Supply taken from you</span></div>
+</div>
+
+<p>No presale, no team allocation, no supply skim — the whole 1,000,000,000 goes into the pool and everyone (including you) buys from the same price.</p>
+<hr />
+    </article>
+    <div class="pn">
+<a class="prev" href="21-hoodfun-how.html"><div class="dir">← Previous</div><div class="lbl">How the launchpad works</div></a>
+<a class="next" href="23-hoodfun-trade.html"><div class="dir">Next →</div><div class="lbl">Trade on the board</div></a>
+</div>
+  </main>
+</div>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <h4>Hood.Tech</h4>
+      <p>The docs for the Hood launchpad on Robinhood Chain — the Telegram bot and the HoodFUN web app. Deploy, lock, earn, and feed $HOT holders in ETH.</p>
+    </div>
+    <div>
+      <h4>Chapters</h4>
+      <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="01-introduction.html">What is HoodTech</a></li>
+        <li><a href="02-robinhood-chain.html">Robinhood Chain</a></li>
+        <li><a href="03-why-hoodtech.html">Why launch here</a></li>
+        <li><a href="10-hot-community.html">$HOT & the fee share</a></li>
+        <li><a href="04-tokenomics-and-fees.html">Supply, fees & lock</a></li>
+        <li><a href="20-hoodfun.html">What is HoodFUN</a></li>
+        <li><a href="21-hoodfun-how.html">How the launchpad works</a></li>
+        <li><a href="22-hoodfun-create.html">Create a coin</a></li>
+        <li><a href="23-hoodfun-trade.html">Trade on the board</a></li>
+        <li><a href="05-bot-guide.html">The bot, step by step</a></li>
+        <li><a href="06-bundles-guide.html">Bundles</a></li>
+        <li><a href="07-selling-and-managing.html">Selling & managing</a></li>
+        <li><a href="08-how-it-works.html">How the engine works</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://t.me/HoodTechBot" target="_blank" rel="noopener">Telegram Bot ↗</a></li>
+        <li><a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram Community ↗</a></li>
+        <li><a href="../">Hood.Tech</a></li>
+        <li><a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">X / Twitter ↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-legal">
+    <span>© 2026 Hood Tech · All liquidity locked, all love kept</span>
+    <span>Not financial advice. Tokens launched via Hood Tech are community assets.</span>
+  </div>
+  <div class="foot-word" aria-hidden="true">Hood.Tech</div>
+</footer>
+</body>
+</html>

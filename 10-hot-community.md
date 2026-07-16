@@ -95,7 +95,7 @@ $HOT has a **fixed 10,000,000 supply** — minted once, no inflation. The split 
 
 ## Getting $HOT
 
-<div class="callout info"><div class="ic">⏳</div><div class="bd"><b>$HOT presale is coming soon on PinkSale.</b> The presale mints the community token that earns this fee share. Watch <a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot on X</a> and the <a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram community</a> for the go-live — details and the pool link will be posted there.</div></div>
+<div class="callout info"><div class="ic">⏳</div><div class="bd"><b>$HOT presale runs Jul 17, 16:00 UTC → Jul 18, 18:00 UTC on PinkSale.</b> The presale mints the community token that earns this fee share. <a href="https://www.pinksale.finance/launchpad/robinhood/0x095357BcfA894556E1D2d4aC8f2330B2079d8b39" target="_blank" rel="noopener">View the presale on PinkSale ↗</a> — and watch <a href="https://x.com/HoodTechBot" target="_blank" rel="noopener">@HoodTechBot on X</a> and the <a href="https://t.me/HoodTechRH" target="_blank" rel="noopener">Telegram community</a> for the go-live.</div></div>
 
 Once $HOT is live, holding it is the whole action — the fee share reaches holders in ETH from all platform activity. Nothing to stake, nothing to lock: hold $HOT, earn from the hood.
 
